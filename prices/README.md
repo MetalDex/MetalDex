@@ -106,6 +106,18 @@ python3 prices/aggregate.py && python3 scripts/build.py
 3. When `__mmgStatus().done` is true, copy `__mmgPack()` into a `.pack` file and run
    `python3 prices/ingest.py --usdjpy <rate> file.pack`.
 
+To move less text by hand, `python3 prices/packdiff.py hashes <src>` lists last week's lines for that source;
+`await __mmgPackDiff('<hashes>')` then reports the pack's SHA-1 and keeps only what changed, read with
+`__mmgDiffChunk(0)`, `__mmgDiffChunk(1)`, ...; save that as a file and `python3 prices/packdiff.py expand <src> <file>
+--sha1 <sha1>` writes `prices/data/raw/<src>-<date>.pack` (it refuses if the checksum doesn't match).
+
+**Listing links in the browser:** Mercari and Yahoo! Flea Market pages (and Yahoo! Auctions pages, when Yahoo
+doesn't answer the script) can only be checked in a browser. `python3 prices/check_links.py --browser-due --all`
+lists the pages that are due. On any page of that site, `__mmgLinkCheck(urls, {gap, batch, max})` opens them in hidden
+frames; poll `__mmgLinkStatus()` and save `__mmgLinkResult()` ("ok <url>" / "dead <url>" lines), then record them with
+`python3 prices/check_links.py --mark ok <file>` and `--mark dead <file>`. Yahoo! Flea Market throttles quickly, so go
+slowly there (e.g. `{gap: 6000, batch: 8, max: 40}`); it stops by itself when a whole batch fails to load.
+
 After changing the catalogue or the matcher: `python3 prices/ingest.py --matcher-data && python3 prices/collectors/make_bundle.py`.
 
 Mercari and Hobby Search are only collected by the browser route: Mercari builds its pages in the browser, and

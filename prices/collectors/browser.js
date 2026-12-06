@@ -101,7 +101,17 @@
     // whole page first; without this only the first ~15 of ~120 cells per page were read.
     const readable = li => li.querySelector('img') && li.querySelector('[data-testid="item-tile-price"]');
     for (let pass = 0; pass < 3; pass++) {
-      for (let y = 0; y < document.body.scrollHeight; y += 500) { window.scrollTo(0, y); await sleep(250); }
+      for (let y = 0; y < document.body.scrollHeight; y += 500) {
+        window.scrollTo(0, y); await sleep(250);
+        // When the browser window is hidden, Mercari fills in cells late (sometimes only while a screenshot is
+        // taken), so wait up to 3 s for the cells on screen before scrolling on.
+        for (let w = 0; w < 12; w++) {
+          const vis = [...document.querySelectorAll('li[data-testid="item-cell"]')]
+            .filter(li => { const b = li.getBoundingClientRect(); return b.bottom > 0 && b.top < innerHeight; });
+          if (vis.every(readable)) break;
+          await sleep(250);
+        }
+      }
       window.scrollTo(0, document.body.scrollHeight); await sleep(800);
       const all = [...document.querySelectorAll('li[data-testid="item-cell"]')];
       if (all.every(readable)) break;
@@ -261,6 +271,61 @@
     const sha = [...new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, '0')).join('').slice(0, 12);
     return { i, of: Math.ceil(t.length / size), sha1: sha, text: t.slice(i * size, (i + 1) * size) };
   };
+  // Week-to-week diff of the packed text, to move less through the chat: lines that were in last week's pack
+  // (hashes from `python3 prices/packdiff.py hashes <src>`) become "=<hash>|<price>" (the price is kept apart
+  // because Mercari's US$ prices move with the exchange rate). `python3 prices/packdiff.py expand` rebuilds it.
+  const sha1 = async t => [...new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(t)))].map(x => x.toString(16).padStart(2, '0')).join('');
+  const normLine = l => {
+    const i = l.indexOf('\t'), head = i < 0 ? l : l.slice(0, i), tail = i < 0 ? '' : l.slice(i);
+    if (l.startsWith('R ')) { const f = head.split(','); if (f.length > 3) { const p = f[3]; f[3] = ''; return [f.join(',') + tail, p]; } }
+    if (l.startsWith('#u ')) { const f = l.split(' '); if (f.length > 2) { const p = f[2]; f[2] = ''; return [f.join(' '), p]; } }
+    return [l, null];
+  };
+  W.__mmgPackDiff = async function (hashes, size = 15000) {
+    const known = new Set(String(hashes || '').split(/\s+/).filter(Boolean));
+    const full = W.__mmgPack(), out = [];
+    let k = 0;
+    for (const l of full.split('\n')) {
+      const [n, p] = normLine(l), h = (await sha1(n)).slice(0, 8);
+      if (known.has(h)) { out.push('=' + h + '|' + (p == null ? '' : p)); k++; } else out.push(l);
+    }
+    W.__mmgDiffText = out.join('\n');
+    return { sha1: (await sha1(full)).slice(0, 12), known: k, lines: out.length, full: full.length, len: W.__mmgDiffText.length, of: Math.ceil(W.__mmgDiffText.length / size) };
+  };
+  W.__mmgDiffChunk = (i, size = 15000) => W.__mmgDiffText.slice(i * size, (i + 1) * size);
+
+  // Check listing pages in hidden same-origin frames (open any page of that site first). Runs in the background;
+  // poll __mmgLinkStatus(), then read __mmgLinkResult() ("ok <url>" / "dead <url>" lines; pages that didn't load
+  // are left out, for next week). Stops by itself when a whole batch fails to load (the site is throttling).
+  W.__mmgLinkCheck = function (urls, o = {}) {
+    const gap = o.gap || 700, batch = o.batch || 20, wait = o.wait || 20000, pause = o.pause || 3000;
+    const list = (Array.isArray(urls) ? urls : String(urls).split(/\s+/)).filter(Boolean).slice(0, o.max || 1e9);
+    const st = W.__mmgLinks = { ok: [], dead: [], nl: [], i: 0, n: list.length, done: false, stop: '' };
+    const OK = /メタリック|ドラゴンクエスト|ドラクエ/, GONE = /見つかりません|削除されました|存在しません|この商品は削除/;
+    const read = f => { try { const d = f.contentDocument, t = d.title || '', x = d.body ? d.body.innerText : '';
+      return OK.test(t) ? 'ok' : GONE.test(x) ? 'dead' : ''; } catch (e) { return ''; } };
+    (async () => {
+      for (let b = 0; b < list.length; b += batch) {
+        const frs = [];
+        for (const u of list.slice(b, b + batch)) {
+          const f = document.createElement('iframe');
+          f.style.cssText = 'position:fixed;left:-3000px;top:0;width:800px;height:600px';
+          f.src = u; document.body.appendChild(f); frs.push([u, f]); await sleep(gap);
+        }
+        for (let t = 0; t < wait; t += 1000) { if (frs.every(([, f]) => read(f))) break; await sleep(1000); }
+        let failed = 0;
+        for (const [u, f] of frs) { const r = read(f); (r ? st[r] : st.nl).push(u); if (!r) failed++; f.remove(); }
+        st.i = b + frs.length;
+        if (failed === frs.length) { st.stop = 'a whole batch failed to load (site throttling?)'; break; }
+        await sleep(pause);
+      }
+      st.done = true;
+    })();
+    return 'checking ' + list.length + ' pages';
+  };
+  W.__mmgLinkStatus = () => { const s = W.__mmgLinks; return s && { i: s.i, n: s.n, ok: s.ok.length, dead: s.dead.length, notLoaded: s.nl.length, done: s.done, stop: s.stop }; };
+  W.__mmgLinkResult = () => { const s = W.__mmgLinks; return s.ok.map(u => 'ok ' + u).concat(s.dead.map(u => 'dead ' + u)).join('\n'); };
+
   W.__mmgChunk = function (i, size = 15000) {
     const o = W.__mmgOut;
     const s = JSON.stringify({ src: o.src, run: o.run, stats: o.stats, error: o.error, records: o.records, unmatched: o.unmatched });

@@ -96,6 +96,9 @@ def main():
     ap.add_argument("--report", action="store_true")
     ap.add_argument("--browser-due", action="store_true",
                     help="print the Mercari / Yahoo! Flea Market pages waiting for a browser check, one URL per line")
+    ap.add_argument("--all", action="store_true",
+                    help="with --browser-due: also list the Yahoo! Auctions pages (for checking them in a browser "
+                         "when Yahoo doesn't answer the script)")
     ap.add_argument("--mark", nargs=2, metavar=("ok|dead", "URLS_FILE"),
                     help="record browser-check results: a file of listing page URLs, one per line")
     a = ap.parse_args()
@@ -130,7 +133,7 @@ def main():
         seen[f_] = seen.get(f_, 0) + 1
     due.sort(key=lambda sl: rank[sl])
     if a.browser_due:
-        print("\n".join(listing_url(s, l) for s, l in due if browser_only(s, l)))
+        print("\n".join(listing_url(s, l) for s, l in due if a.all or browser_only(s, l)))
         return 0
     n_browser = sum(browser_only(s, l) for s, l in due)
     due = [sl for sl in due if not browser_only(*sl)]
