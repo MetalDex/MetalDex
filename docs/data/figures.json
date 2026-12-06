@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-11-30",
+ "generated": "2026-12-06",
  "lines": {
   "mmg": "Metallic Monsters Gallery",
   "battle": "MMG Battle",
@@ -301,12 +301,12 @@
   {
    "section": "Items",
    "name": "Erdrick's equipment",
-   "count": 5
+   "count": 6
   },
   {
    "section": "Items",
    "name": "Zenithian equipment",
-   "count": 4
+   "count": 5
   }
  ],
  "exclusive_labels": {
@@ -319,7 +319,7 @@
   "bundle": "Bundled with a game edition",
   "prize": "Prize / campaign only (never sold)"
  },
- "count": 226,
+ "count": 228,
  "figures": [
   {
    "id": "slime",
@@ -742,7 +742,7 @@
    "first_release": "2026-11",
    "hs_id": "11435189",
    "image": "https://www.1999.co.jp/itbig143/11435189.jpg",
-   "notes": "Upcoming.",
+   "notes": "Released November 2026.",
    "aka": [
     "Peach Slime"
    ],
@@ -780,6 +780,10 @@
     {
      "label": "Square Enix e-STORE",
      "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
     }
    ],
    "wiki": "https://dragon-quest.org/wiki/Pink_slime",
@@ -797,7 +801,7 @@
    "first_release": "2026-11",
    "hs_id": "11435190",
    "image": "https://www.1999.co.jp/itbig143/11435190.jpg",
-   "notes": "Upcoming.",
+   "notes": "Released November 2026.",
    "aka": [],
    "releases": [
     {
@@ -833,6 +837,10 @@
     {
      "label": "Square Enix e-STORE",
      "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
     }
    ],
    "wiki": "https://dragon-quest.org/wiki/Lime_slime",
@@ -4889,7 +4897,7 @@
    "first_release": "2026-11",
    "hs_id": "11435192",
    "image": "https://www.1999.co.jp/itbig143/11435192.jpg",
-   "notes": "Upcoming.",
+   "notes": "Released November 2026.",
    "aka": [
     "Rainbow Rock"
    ],
@@ -4923,6 +4931,10 @@
     {
      "label": "Square Enix e-STORE",
      "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
     }
    ],
    "section": "Other monsters",
@@ -4939,7 +4951,7 @@
    "first_release": "2026-11",
    "hs_id": "11435191",
    "image": "https://www.1999.co.jp/itbig143/11435191.jpg",
-   "notes": "Upcoming.",
+   "notes": "Released November 2026.",
    "aka": [],
    "releases": [
     {
@@ -4975,6 +4987,10 @@
     {
      "label": "Square Enix e-STORE",
      "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
     }
    ],
    "wiki": "https://dragon-quest.org/wiki/Cursed_rock",
@@ -10799,6 +10815,44 @@
    "order": 222
   },
   {
+   "id": "item-mcdonalds-dual-swords-2018",
+   "name_ja": "ロトの剣マットゴールドver.＆王者のつるぎ紅 2体セット（非売品）",
+   "name_en": "Special: Erdrick's Sword (Matte Gold) & Sword of Kings (Red), McDonald's 2018 prize",
+   "line": "items",
+   "variant": "Matte gold / Red",
+   "exclusive": "prize",
+   "first_release": "2018",
+   "hs_id": null,
+   "image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/dual-swords.jpg",
+   "notes": "Prize in the 2018 McDonald's x Dragon Quest retweet campaign (the first one), given to random winners; never sold. Two-sword set: matte gold Erdrick's sword and a red Sword of Kings. 100 units.",
+   "aka": [
+    "McDonald's dual swords",
+    "Sword of Kings",
+    "王者のつるぎ紅",
+    "マクドナルド"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "Metal Dracky (used with permission)",
+    "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+   },
+   "remote_image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/dual-swords.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Erdrick's_Sword"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
+   "section": "Items",
+   "group": "Erdrick's equipment",
+   "order": 223
+  },
+  {
    "id": "item-zenithian-sword-shield",
    "name_ja": "スペシャル 天空の剣＆天空の盾",
    "name_en": "Special: Zenithian Sword & Shield",
@@ -10829,7 +10883,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 223
+   "order": 224
   },
   {
    "id": "item-zenithian-armour-helm",
@@ -10862,7 +10916,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 224
+   "order": 225
   },
   {
    "id": "item-zenithian-sword-shield-40th",
@@ -10895,7 +10949,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 225
+   "order": 226
   },
   {
    "id": "item-zenithian-armour-helm-40th",
@@ -10928,7 +10982,44 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 226
+   "order": 227
+  },
+  {
+   "id": "item-zenithian-sword-gold-mcdonalds-2019",
+   "name_ja": "映画化記念「天空のつるぎ」黄金版（非売品）",
+   "name_en": "Special: Zenithian Sword (Gold), McDonald's 2019 prize",
+   "line": "items",
+   "variant": "Gold",
+   "exclusive": "prize",
+   "first_release": "2019",
+   "hs_id": null,
+   "image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/gold-zenithian-sword.jpg",
+   "notes": "Prize in the second McDonald's x Dragon Quest retweet campaign (2019), celebrating the Dragon Quest: Your Story movie; given to random winners, never sold. Gold Zenithian sword, 100 units.",
+   "aka": [
+    "Gold Zenithian Sword",
+    "天空のつるぎ 黄金版",
+    "マクドナルド"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "Metal Dracky (used with permission)",
+    "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+   },
+   "remote_image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/gold-zenithian-sword.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Zenithian_Sword"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
+   "section": "Items",
+   "group": "Zenithian equipment",
+   "order": 228
   }
  ]
 }

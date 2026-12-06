@@ -83,8 +83,10 @@ GROUPS = [
         ("Orbs", ["item-orbs-red-green", "item-orbs-blue-purple", "item-orbs-silver-yellow"]),
         ("Consumables", ["item-medicinal-herb", "item-chimaera-wing", "item-magic-water"]),
         ("Erdrick's equipment", ["item-loto-sword-shield", "item-loto-armour-helm", "item-loto-sword-shield-35th",
-                                 "item-loto-sword-shield-40th", "item-loto-armour-helm-40th"]),
+                                 "item-loto-sword-shield-40th", "item-loto-armour-helm-40th",
+                                 "item-mcdonalds-dual-swords-2018"]),
         ("Zenithian equipment", ["item-zenithian-sword-shield", "item-zenithian-armour-helm",
-                                 "item-zenithian-sword-shield-40th", "item-zenithian-armour-helm-40th"]),
+                                 "item-zenithian-sword-shield-40th", "item-zenithian-armour-helm-40th",
+                                 "item-zenithian-sword-gold-mcdonalds-2019"]),
     ]),
 ]

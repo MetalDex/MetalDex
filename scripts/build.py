@@ -69,6 +69,7 @@ def hs_image(hs_id: str) -> str:
 
 
 GUIDE = "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+ITEMS_GUIDE = "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
 
 
 def image_credit(url: str, fig: dict, override: str) -> dict | None:
@@ -85,7 +86,7 @@ def image_credit(url: str, fig: dict, override: str) -> dict | None:
     if "1999.co.jp" in host:
         return {"label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)", "url": f"https://www.1999.co.jp/{fig['hs_id']}" if fig.get("hs_id") else "https://www.1999.co.jp/"}
     if "metalfigurecollector.com" in host:
-        return {"label": "Metal Dracky (used with permission)", "url": GUIDE}
+        return {"label": "Metal Dracky (used with permission)", "url": ITEMS_GUIDE if fig.get("line") == "items" else GUIDE}
     if "mercdn.net" in host:
         return {"label": "Mercari seller", "url": "https://jp.mercari.com/"}
     if "r10s.jp" in host or "rakuten" in host:
