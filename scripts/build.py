@@ -38,7 +38,7 @@ SOURCE_LABELS = {
     "hobbysearch": "Hobby Search",
 }
 LINES = {"mmg": "Metallic Monsters Gallery", "battle": "MMG Battle", "dai": "MMG – Adventure of Dai", "items": "Metallic Items Gallery"}
-EXCLUSIVE = {"": None, "official-shop": "Official Shop exclusive", "estore": "e-STORE only", "limited": "Limited (channel unverified)", "yahoo": "Yahoo! Shopping exclusive", "event": "Event exclusive", "loft": "LOFT exclusive / advance sale", "bundle": "Bundled with a game edition", "prize": "Prize / campaign only (never sold)"}
+EXCLUSIVE = {"": None, "official-shop": "Official Shop exclusive", "estore": "e-STORE only", "limited": "Limited (channel unverified)", "yahoo": "Yahoo! Shopping exclusive", "event": "Event exclusive", "loft": "LOFT exclusive / advance sale", "bundle": "Bundled with a game or Blu-ray edition", "prize": "Prize / campaign only (never sold)"}
 ID_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 DATE_RE = re.compile(r"^\d{4}(-\d{2}(-\d{2})?)?$")
 # Photos may only come from these sites (or a contributed file under docs/img/contrib/), so a bad edit can't point

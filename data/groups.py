@@ -77,7 +77,8 @@ GROUPS = [
         ("Malign vines", ["hellbaum", "hellbaum-roots-set", "rose-butler", "evil-plant"]),
     ]),
     ("Items", [
-        ("Chest, keys & medal", ["item-treasure-chest", "item-mini-medal", "item-magic-key", "item-magic-key-2027", "item-thiefs-key", "item-ultimate-key", "item-ultimate-key-2027"]),
+        ("Chest, keys & medal", ["item-treasure-chest", "item-mini-medal", "item-magic-key", "item-magic-key-2027", "item-thiefs-key", "item-ultimate-key", "item-ultimate-key-2027",
+                                  "item-ultimate-key-zoma-2018"]),
         ("Key items", ["item-sage-stone", "item-book-of-satori", "item-sun-stone", "item-staff-of-rain",
                        "item-rainbow-drop", "item-token-of-loto", "item-mirror-of-ra"]),
         ("Orbs", ["item-orbs-red-green", "item-orbs-blue-purple", "item-orbs-silver-yellow"]),
@@ -87,6 +88,7 @@ GROUPS = [
                                  "item-mcdonalds-dual-swords-2018"]),
         ("Zenithian equipment", ["item-zenithian-sword-shield", "item-zenithian-armour-helm",
                                  "item-zenithian-sword-shield-40th", "item-zenithian-armour-helm-40th",
-                                 "item-zenithian-sword-gold-mcdonalds-2019"]),
+                                 "item-zenithian-sword-gold-mcdonalds-2019",
+                                 "item-zenithian-sword-movie-2020"]),
     ]),
 ]

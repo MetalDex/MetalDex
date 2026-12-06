@@ -41,7 +41,7 @@ EXCLUDE = re.compile(
     r"ぼーんふぁいたー|"
     # other Dragon Quest lines sellers tag "メタリック モンスターズギャラリー": bottle caps, the 立体モンスター図鑑 figures, Battle Road
     r"ぼとるきゃっぷ|立体もんすたー図鑑|ばとるろーど|"
-    r"きーほるだー|すとらっぷ|こいん|ぶらいとあーつ|そふび|ぬいぐるみ|一番くじ|がちゃ|ぽーちのみ|写真のみ|ぽすたー|"
+    r"きーほるだー|すとらっぷ|^(?!.*(?:天空|movie|ゆあすとーりー)).*こいん|ぶらいとあーつ|そふび|ぬいぐるみ|一番くじ|がちゃ|ぽーちのみ|写真のみ|ぽすたー|"
     # display stands sold on their own (third-party stands for the Items Gallery swords and shields);
     # a figure listed "with stand" (台座付き / 台座あり) is still a figure
     r"台座(?!付|つき|あり|有|込)"
@@ -60,7 +60,7 @@ ANNIV = re.compile(r"[0-9]+周年|[0-9]+th")
 LOTO_BOTH = re.compile(r"(剣|盾).*(鎧|兜)|(鎧|兜).*(剣|盾)")
 GOLDISH = re.compile(r"ごーるど|gold|金色|金の|きんいろ|ろーずごーるど|あんてぃーく")
 # Figures with no gold version, where sellers write \"ゴールド\" for the normal metallic finish.
-GOLD_IS_FINISH = {"onion-king", "great-dragon"}
+GOLD_IS_FINISH = {"onion-king", "great-dragon", "item-mcdonalds-dual-swords-2018"}
 
 NEW_WORDS = re.compile(r"未開封|新品|未使用|unopened|brandnew")
 USED_WORDS = re.compile(r"中古|開封済|開封品|used|現状品|ゆーずど|難あり")
@@ -97,6 +97,9 @@ TOKENS = {
     "battle-slime": [r"ばとる|battle"], "battle-liquid-metal-slime": [r"ばとる|battle"],
     "battle-mimic": [r"ばとる|battle"], "battle-killing-machine": [r"ばとる|battle"],
     "battle-great-dragon": [r"ばとる|battle"],
+    "item-ultimate-key-zoma-2018": [r"ぞーま|脱出|非売品|zoma|しるばー"],
+    "item-zenithian-sword-gold-mcdonalds-2019": [r"黄金|まくどなるど|mcdonald|映画化記念|ごーるど|gold|金色"],
+    "item-zenithian-sword-movie-2020": [r"movie|むーびー|ゆあすとーりー|yourstory|ぶるーれい|bluray|blu-ray|こいん|coin|特典"],
 }
 
 # Extra names seen in listings (written as they appear; they are normalised like everything else).
@@ -135,6 +138,8 @@ EXTRA_NAMES = {
     "evil-priest": ["エビプリ"],
     "pasty-pastry": ["コロネ ホワイト"],
     "hellbaum-roots-set": ["ヘルバオムのねっこ"],
+    "item-zenithian-sword-movie-2020": ["スライムゴールドコイン", "ゴールドコイン", "スライムコイン"],
+    "item-mcdonalds-dual-swords-2018": ["王者のつるぎ", "王者の剣", "王者のつるぎ紅 2体セット", "王者の剣紅 2体セット"],
 }
 
 # Variant figures that use another figure's name as their base (name_ja doesn't contain it cleanly).
@@ -155,12 +160,20 @@ BASE_OVERRIDE = {
     "hagu-lemon-l": ["はぐレモン"],
     "big-eye-critical": ["おおめだま"],
     "slamichi-astron": ["スラミチ"],
+    "item-ultimate-key-zoma-2018": ["さいごのかぎ", "さいごの鍵"],
+    "item-zenithian-sword-gold-mcdonalds-2019": ["映画化記念「天空のつるぎ」黄金版", "天空のつるぎ", "天空の剣"],
+    "item-zenithian-sword-movie-2020": ["天空の剣 Movie Color ver. とスライムゴールドコインセット", "天空の剣", "天空のつるぎ"],
 }
 
 # When both are found, the second is part of the first's name in listings (e.g. "ミミック（宝箱）").
 # The 2027 keys (魔法の鍵 / 最後の鍵) are new sculpts; a title naming both spellings means the older key.
 SHADOWS = {"mimic": ["item-treasure-chest"], "cannibox": ["item-treasure-chest"], "battle-mimic": ["item-treasure-chest"],
-           "item-magic-key": ["item-magic-key-2027"], "item-ultimate-key": ["item-ultimate-key-2027"]}
+           "item-magic-key": ["item-magic-key-2027"], "item-ultimate-key": ["item-ultimate-key-2027"],
+           "item-ultimate-key-zoma-2018": ["item-ultimate-key-2027", "zoma"],
+           # the Your Story Blu-ray sword comes with a gold slime coin
+           "item-zenithian-sword-movie-2020": ["item-zenithian-sword-gold-mcdonalds-2019", "slime"],
+           # the 2018 McDonald's set is a matte gold Erdrick's sword + red Sword of Kings, not the Special sets
+           "item-mcdonalds-dual-swords-2018": ["item-loto-sword-shield", "item-loto-sword-shield-35th", "item-loto-sword-shield-40th"]}
 
 KATA = {c: c - 0x60 for c in range(0x30A1, 0x30F7)}
 

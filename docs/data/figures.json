@@ -281,7 +281,7 @@
   {
    "section": "Items",
    "name": "Chest, keys & medal",
-   "count": 7
+   "count": 8
   },
   {
    "section": "Items",
@@ -306,7 +306,7 @@
   {
    "section": "Items",
    "name": "Zenithian equipment",
-   "count": 5
+   "count": 6
   }
  ],
  "exclusive_labels": {
@@ -316,10 +316,10 @@
   "yahoo": "Yahoo! Shopping exclusive",
   "event": "Event exclusive",
   "loft": "LOFT exclusive / advance sale",
-  "bundle": "Bundled with a game edition",
+  "bundle": "Bundled with a game or Blu-ray edition",
   "prize": "Prize / campaign only (never sold)"
  },
- "count": 228,
+ "count": 230,
  "figures": [
   {
    "id": "slime",
@@ -10173,6 +10173,47 @@
    "order": 204
   },
   {
+   "id": "item-ultimate-key-zoma-2018",
+   "name_ja": "さいごのかぎ（大魔王ゾーマからの脱出バージョン）非売品",
+   "name_en": "Ultimate key (Escape from the Great Demon King Zoma)",
+   "line": "items",
+   "variant": "Escape from Zoma (silver)",
+   "exclusive": "event",
+   "first_release": "2018",
+   "hs_id": null,
+   "image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/escape-from-zoma-key.jpg",
+   "notes": "Given to premium-ticket buyers at the 2018 SCRAP real escape game \"Escape from the Great Demon King Zoma\" at Makuhari Messe, Chiba; never sold. Silver Ultimate key in a treasure-chest box. Resale listings call it 「さいごのカギ【限定非売品】」 and say it was made to order (完全受注生産).",
+   "aka": [
+    "Escape from Zoma Ultimate key",
+    "さいごのカギ 限定非売品",
+    "大魔王ゾーマからの脱出"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "Metal Dracky (used with permission)",
+    "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+   },
+   "remote_image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/escape-from-zoma-key.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Ultimate_Key"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    },
+    {
+     "label": "paypayfleamarket.yahoo.co.jp",
+     "url": "https://paypayfleamarket.yahoo.co.jp/item/z683324128"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
+   "section": "Items",
+   "group": "Chest, keys & medal",
+   "order": 205
+  },
+  {
    "id": "item-sage-stone",
    "name_ja": "けんじゃのいし",
    "name_en": "Sage's stone",
@@ -10203,7 +10244,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sage's_stone",
    "section": "Items",
    "group": "Key items",
-   "order": 205
+   "order": 206
   },
   {
    "id": "item-book-of-satori",
@@ -10236,7 +10277,7 @@
    "wiki": "https://dragon-quest.org/wiki/Words_of_Wisdom",
    "section": "Items",
    "group": "Key items",
-   "order": 206
+   "order": 207
   },
   {
    "id": "item-sun-stone",
@@ -10269,7 +10310,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sunstone",
    "section": "Items",
    "group": "Key items",
-   "order": 207
+   "order": 208
   },
   {
    "id": "item-staff-of-rain",
@@ -10302,7 +10343,7 @@
    "wiki": "https://dragon-quest.org/wiki/Staff_of_Rain",
    "section": "Items",
    "group": "Key items",
-   "order": 208
+   "order": 209
   },
   {
    "id": "item-rainbow-drop",
@@ -10335,7 +10376,7 @@
    "wiki": "https://dragon-quest.org/wiki/Rainbow_Drop",
    "section": "Items",
    "group": "Key items",
-   "order": 209
+   "order": 210
   },
   {
    "id": "item-token-of-loto",
@@ -10368,7 +10409,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mark_of_Erdrick",
    "section": "Items",
    "group": "Key items",
-   "order": 210
+   "order": 211
   },
   {
    "id": "item-mirror-of-ra",
@@ -10401,7 +10442,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ra's_Mirror",
    "section": "Items",
    "group": "Key items",
-   "order": 211
+   "order": 212
   },
   {
    "id": "item-orbs-red-green",
@@ -10434,7 +10475,7 @@
    "wiki": "https://dragon-quest.org/wiki/Red_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 212
+   "order": 213
   },
   {
    "id": "item-orbs-blue-purple",
@@ -10467,7 +10508,7 @@
    "wiki": "https://dragon-quest.org/wiki/Blue_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 213
+   "order": 214
   },
   {
    "id": "item-orbs-silver-yellow",
@@ -10500,7 +10541,7 @@
    "wiki": "https://dragon-quest.org/wiki/Silver_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 214
+   "order": 215
   },
   {
    "id": "item-medicinal-herb",
@@ -10545,7 +10586,7 @@
    "wiki": "https://dragon-quest.org/wiki/Medicinal_herb",
    "section": "Items",
    "group": "Consumables",
-   "order": 215
+   "order": 216
   },
   {
    "id": "item-chimaera-wing",
@@ -10582,7 +10623,7 @@
    "wiki": "https://dragon-quest.org/wiki/Chimaera_wing",
    "section": "Items",
    "group": "Consumables",
-   "order": 216
+   "order": 217
   },
   {
    "id": "item-magic-water",
@@ -10619,7 +10660,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_water",
    "section": "Items",
    "group": "Consumables",
-   "order": 217
+   "order": 218
   },
   {
    "id": "item-loto-sword-shield",
@@ -10652,7 +10693,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 218
+   "order": 219
   },
   {
    "id": "item-loto-armour-helm",
@@ -10697,7 +10738,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Armour",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 219
+   "order": 220
   },
   {
    "id": "item-loto-sword-shield-35th",
@@ -10730,7 +10771,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 220
+   "order": 221
   },
   {
    "id": "item-loto-sword-shield-40th",
@@ -10771,7 +10812,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 221
+   "order": 222
   },
   {
    "id": "item-loto-armour-helm-40th",
@@ -10812,7 +10853,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Armour",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 222
+   "order": 223
   },
   {
    "id": "item-mcdonalds-dual-swords-2018",
@@ -10850,7 +10891,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 223
+   "order": 224
   },
   {
    "id": "item-zenithian-sword-shield",
@@ -10883,7 +10924,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 224
+   "order": 225
   },
   {
    "id": "item-zenithian-armour-helm",
@@ -10916,7 +10957,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 225
+   "order": 226
   },
   {
    "id": "item-zenithian-sword-shield-40th",
@@ -10949,7 +10990,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 226
+   "order": 227
   },
   {
    "id": "item-zenithian-armour-helm-40th",
@@ -10982,7 +11023,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 227
+   "order": 228
   },
   {
    "id": "item-zenithian-sword-gold-mcdonalds-2019",
@@ -11019,7 +11060,44 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 228
+   "order": 229
+  },
+  {
+   "id": "item-zenithian-sword-movie-2020",
+   "name_ja": "天空の剣 Movie Color ver. とスライムゴールドコインセット（非売品）",
+   "name_en": "Special: Zenithian Sword (Movie Color) & Gold Slime Coin, Your Story Blu-ray bonus",
+   "line": "items",
+   "variant": "Movie Color",
+   "exclusive": "bundle",
+   "first_release": "2020",
+   "hs_id": null,
+   "image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/movie-ver-sword-1.jpg",
+   "notes": "Bonus with the 2020 \"Dragon Quest: Your Story\" Blu-ray Deluxe Edition; never sold on its own. Zenithian sword in movie colours (hilt mostly silver), with a gold slime coin.",
+   "aka": [
+    "Movie Color Zenithian Sword",
+    "Your Story Blu-ray",
+    "ユア・ストーリー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "Metal Dracky (used with permission)",
+    "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+   },
+   "remote_image": "https://metalfigurecollector.com/wp-content/uploads/2026/12/movie-ver-sword-1.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Zenithian_Sword"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
+   "section": "Items",
+   "group": "Zenithian equipment",
+   "order": 230
   }
  ]
 }
