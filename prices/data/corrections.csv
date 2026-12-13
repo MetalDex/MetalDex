@@ -2,10 +2,9 @@ source,listing_id,figure_id,reason,reported_by,date
 yahoo,z666716382,exclude,"set of 3 slimes (normal, 40th, Loto blue); 30-sale photo review",maintainer,2026-10-30
 yahoo,s1240829885,exclude,"different slime (matte glitter, winking face, no box); seller unsure; community report",community report,2026-11-03
 yahoo,p1244264211,exclude,"unboxed, unidentified slime (title: 'Premium Slime? details unknown'); community report",community report,2026-11-03
-yahoo,z676112966,item-ultimate-key-zoma-2018,"Escape from Zoma Ultimate key (listing text: 2018 Makuhari escape-game premium-ticket bonus); was excluded 2026-11-08",maintainer,2026-12-06
-yahoo,z683324128,item-ultimate-key-zoma-2018,"Escape from Zoma Ultimate key (listing text: 2018 Makuhari escape-game premium-ticket bonus); was excluded 2026-11-08",maintainer,2026-12-06
+yahoo,z676112966,item-ultimate-key-zoma-2018,Escape from Zoma Ultimate key (listing text: 2018 Makuhari escape-game premium-ticket bonus); was excluded 2026-11-08,maintainer,2026-12-06
+yahoo,z683324128,item-ultimate-key-zoma-2018,Escape from Zoma Ultimate key (listing text: 2018 Makuhari escape-game premium-ticket bonus); was excluded 2026-11-08,maintainer,2026-12-06
 yahoo,z711088112,exclude,"lot: Escape from Zoma Ultimate key sold with a regular Ultimate key and Magic key (3-key set, not sold separately)",maintainer,2026-12-06
-yahoo,z714743032,exclude,"Metallic Items Gallery mini Liquid metal sword (はぐれメタルの剣), not the figure; weekly review",weekly review,2026-11-08
 mercari,m45802508256,exclude,lot of 4 drake slime figures (ドラゴスライム系4); weekly review,weekly review,2026-11-08
 yahoo,z664277480,drakeslime-dq7r,DQVII Reimagined gold edition; title says ドラクエ7 / 7発売記念 / 記念 without Reimagined,weekly review,2026-11-15
 yahoo,z662447880,drakeslime-dq7r,DQVII Reimagined gold edition; title says ドラクエ7 / 7発売記念 / 記念 without Reimagined,weekly review,2026-11-15
@@ -21,3 +20,15 @@ mercari,m76131669850,exclude,"bottle cap (ボトルキャップ), not a Metallic
 mercari,m61091483374,exclude,"bottle cap (ボトルキャップ), not a Metallic Monsters Gallery figure",maintainer,2026-11-22
 mercari,m19662982611,exclude,"立体モンスター図鑑 figure, another line",maintainer,2026-11-22
 mercari,m56318237500,exclude,"Battle Road (バトルロード) item, another line",maintainer,2026-11-22
+yahoo,z600805582,item-mini-liquid-metal-shield,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z603788282,item-mini-liquid-metal-sword,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z600364352,item-mini-liquid-metal-shield,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z585353858,item-mini-liquid-metal-sword,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z646744288,item-mini-liquid-metal-shield,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z650268134,item-mini-liquid-metal-sword,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z693841760,item-mini-liquid-metal-shield,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z701786918,item-mini-liquid-metal-sword,"Metallic Items Gallery Mini piece (title says ミニ), was counted as Liquid metal slime",maintainer,2026-12-13
+yahoo,z714743032,item-mini-liquid-metal-sword,Metallic Items Gallery Mini Liquid Metal sword; was excluded 2026-11-08 before the Mini line was tracked,maintainer,2026-12-13
+yahoo,z617256982,item-mini-zenithian-sword,"Metallic Items Gallery Mini piece (title says ミニ), was counted as the Special Zenithian sword & shield",maintainer,2026-12-13
+yahoo,z646746060,item-mini-zenithian-sword,"Metallic Items Gallery Mini piece (title says ミニ), was counted as the Special Zenithian sword & shield",maintainer,2026-12-13
+yahoo,z734873750,exclude,"Erdrick's sword + Zenithian shield (¥1,800): two pieces from different sets, probably Mini keychains; was counted as the Special Erdrick's sword & shield",maintainer,2026-12-13

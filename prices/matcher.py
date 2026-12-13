@@ -41,7 +41,8 @@ EXCLUDE = re.compile(
     r"ぼーんふぁいたー|"
     # other Dragon Quest lines sellers tag "メタリック モンスターズギャラリー": bottle caps, the 立体モンスター図鑑 figures, Battle Road
     r"ぼとるきゃっぷ|立体もんすたー図鑑|ばとるろーど|"
-    r"きーほるだー|すとらっぷ|^(?!.*(?:天空|movie|ゆあすとーりー)).*こいん|ぶらいとあーつ|そふび|ぬいぐるみ|一番くじ|がちゃ|ぽーちのみ|写真のみ|ぽすたー|"
+    # keychains are another line, except the Metallic Items Gallery Mini (keychain-size swords and shields)
+    r"^(?!.*あいてむずぎゃらりーみに)(?=.*きーほるだー)|すとらっぷ|^(?!.*(?:天空|movie|ゆあすとーりー)).*こいん|ぶらいとあーつ|そふび|ぬいぐるみ|一番くじ|がちゃ|ぽーちのみ|写真のみ|ぽすたー|"
     # display stands sold on their own (third-party stands for the Items Gallery swords and shields);
     # a figure listed "with stand" (台座付き / 台座あり) is still a figure
     r"台座(?!付|つき|あり|有|込)"
@@ -66,6 +67,8 @@ NEW_WORDS = re.compile(r"未開封|新品|未使用|unopened|brandnew")
 USED_WORDS = re.compile(r"中古|開封済|開封品|used|現状品|ゆーずど|難あり")
 
 # Required words for figures that share a name with another figure.
+# "ミニ" for the Items Gallery Mini, but not ミニデーモン / ミニメダル
+MINI = r"(?<!ちいさな)みに(?!でーもん|めだる)|mini"
 TOKENS = {
     "slime-25th": [r"25周年|25th"], "king-slime-25th": [r"25周年|25th"], "liquid-metal-slime-25th": [r"25周年|25th"],
     "liquid-metal-slime-gold-30th": [r"30周年|30th"],
@@ -99,6 +102,9 @@ TOKENS = {
     "battle-great-dragon": [r"ばとる|battle"],
     "item-ultimate-key-zoma-2018": [r"ぞーま|脱出|非売品|zoma|しるばー"],
     "item-zenithian-sword-gold-mcdonalds-2019": [r"黄金|まくどなるど|mcdonald|映画化記念|ごーるど|gold|金色"],
+    # Metallic Items Gallery Mini: same names as the Special sets, told apart by "ミニ"; the Liquid Metal pieces only exist as Mini
+    "item-mini-loto-sword": [MINI], "item-mini-loto-shield": [MINI], "item-mini-zenithian-sword": [MINI],
+    "item-mini-zenithian-shield": [MINI],
     "item-zenithian-sword-movie-2020": [r"movie|むーびー|ゆあすとーりー|yourstory|ぶるーれい|bluray|blu-ray|こいん|coin|特典"],
 }
 
@@ -162,6 +168,10 @@ BASE_OVERRIDE = {
     "slamichi-astron": ["スラミチ"],
     "item-ultimate-key-zoma-2018": ["さいごのかぎ", "さいごの鍵"],
     "item-zenithian-sword-gold-mcdonalds-2019": ["映画化記念「天空のつるぎ」黄金版", "天空のつるぎ", "天空の剣"],
+    "item-mini-loto-sword": ["ロトの剣", "ロトのつるぎ"], "item-mini-loto-shield": ["ロトの盾", "ロトのたて"],
+    "item-mini-zenithian-sword": ["天空の剣", "天空のつるぎ"], "item-mini-zenithian-shield": ["天空の盾", "天空のたて"],
+    "item-mini-liquid-metal-sword": ["はぐれメタルの剣", "はぐれメタルのつるぎ"],
+    "item-mini-liquid-metal-shield": ["はぐれメタルの盾", "はぐれメタルのたて"],
     "item-zenithian-sword-movie-2020": ["天空の剣 Movie Color ver. とスライムゴールドコインセット", "天空の剣", "天空のつるぎ"],
 }
 

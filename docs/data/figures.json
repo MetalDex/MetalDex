@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated": "2026-12-06",
+ "generated": "2026-12-13",
  "lines": {
   "mmg": "Metallic Monsters Gallery",
   "battle": "MMG Battle",
@@ -307,6 +307,11 @@
    "section": "Items",
    "name": "Zenithian equipment",
    "count": 6
+  },
+  {
+   "section": "Items",
+   "name": "Metallic Items Gallery Mini",
+   "count": 6
   }
  ],
  "exclusive_labels": {
@@ -319,7 +324,7 @@
   "bundle": "Bundled with a game or Blu-ray edition",
   "prize": "Prize / campaign only (never sold)"
  },
- "count": 230,
+ "count": 236,
  "figures": [
   {
    "id": "slime",
@@ -11098,6 +11103,284 @@
    "section": "Items",
    "group": "Zenithian equipment",
    "order": 230
+  },
+  {
+   "id": "item-mini-loto-sword",
+   "name_ja": "ミニ ロトの剣",
+   "name_en": "Mini: Erdrick's Sword",
+   "line": "items",
+   "variant": "Mini (keychain)",
+   "exclusive": null,
+   "first_release": "2020-11",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/3/MW53229-BOX_S1_001.jpg",
+   "notes": "Metallic Items Gallery Mini: keychain-size die-cast piece (zinc die-cast and iron, about 40–70 mm tall without the key ring). One of 6 pieces sold blind (one random piece per box; an 8-box BOX may not hold all 6). First released November 2020 (8-box BOX ¥7,600 + tax); re-run on the e-STORE 2025-08-23 (8-box BOX MW53229-BOX, ¥8,360).",
+   "aka": [
+    "Erdrick's Sword keychain",
+    "ロトの剣 キーホルダー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/3/MW53229-BOX_S1_001.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Erdrick's_Sword"
+    },
+    {
+     "label": "Square Enix e-STORE",
+     "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "4gamer.net",
+     "url": "https://www.4gamer.net/games/377/G037707/20201016064/"
+    },
+    {
+     "label": "inside-games.jp",
+     "url": "https://www.inside-games.jp/article/2025/07/17/169566.html"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
+   "section": "Items",
+   "group": "Metallic Items Gallery Mini",
+   "order": 231
+  },
+  {
+   "id": "item-mini-loto-shield",
+   "name_ja": "ミニ ロトの盾",
+   "name_en": "Mini: Erdrick's Shield",
+   "line": "items",
+   "variant": "Mini (keychain)",
+   "exclusive": null,
+   "first_release": "2020-11",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/4/MW53229-BOX_S1_002.jpg",
+   "notes": "Metallic Items Gallery Mini: keychain-size die-cast piece (zinc die-cast and iron, about 40–70 mm tall without the key ring). One of 6 pieces sold blind (one random piece per box; an 8-box BOX may not hold all 6). First released November 2020 (8-box BOX ¥7,600 + tax); re-run on the e-STORE 2025-08-23 (8-box BOX MW53229-BOX, ¥8,360).",
+   "aka": [
+    "Erdrick's Shield keychain",
+    "ロトの盾 キーホルダー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/4/MW53229-BOX_S1_002.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Erdrick's_Shield"
+    },
+    {
+     "label": "Square Enix e-STORE",
+     "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "4gamer.net",
+     "url": "https://www.4gamer.net/games/377/G037707/20201016064/"
+    },
+    {
+     "label": "inside-games.jp",
+     "url": "https://www.inside-games.jp/article/2025/07/17/169566.html"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Erdrick's_Shield",
+   "section": "Items",
+   "group": "Metallic Items Gallery Mini",
+   "order": 232
+  },
+  {
+   "id": "item-mini-zenithian-sword",
+   "name_ja": "ミニ 天空の剣",
+   "name_en": "Mini: Zenithian Sword",
+   "line": "items",
+   "variant": "Mini (keychain)",
+   "exclusive": null,
+   "first_release": "2020-11",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/5/MW53229-BOX_S1_003.jpg",
+   "notes": "Metallic Items Gallery Mini: keychain-size die-cast piece (zinc die-cast and iron, about 40–70 mm tall without the key ring). One of 6 pieces sold blind (one random piece per box; an 8-box BOX may not hold all 6). First released November 2020 (8-box BOX ¥7,600 + tax); re-run on the e-STORE 2025-08-23 (8-box BOX MW53229-BOX, ¥8,360).",
+   "aka": [
+    "Zenithian Sword keychain",
+    "天空の剣 キーホルダー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/5/MW53229-BOX_S1_003.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Zenithian_Sword"
+    },
+    {
+     "label": "Square Enix e-STORE",
+     "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "4gamer.net",
+     "url": "https://www.4gamer.net/games/377/G037707/20201016064/"
+    },
+    {
+     "label": "inside-games.jp",
+     "url": "https://www.inside-games.jp/article/2025/07/17/169566.html"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
+   "section": "Items",
+   "group": "Metallic Items Gallery Mini",
+   "order": 233
+  },
+  {
+   "id": "item-mini-zenithian-shield",
+   "name_ja": "ミニ 天空の盾",
+   "name_en": "Mini: Zenithian Shield",
+   "line": "items",
+   "variant": "Mini (keychain)",
+   "exclusive": null,
+   "first_release": "2020-11",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/7/MW53229-BOX_S2_001.jpg",
+   "notes": "Metallic Items Gallery Mini: keychain-size die-cast piece (zinc die-cast and iron, about 40–70 mm tall without the key ring). One of 6 pieces sold blind (one random piece per box; an 8-box BOX may not hold all 6). First released November 2020 (8-box BOX ¥7,600 + tax); re-run on the e-STORE 2025-08-23 (8-box BOX MW53229-BOX, ¥8,360).",
+   "aka": [
+    "Zenithian Shield keychain",
+    "天空の盾 キーホルダー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/7/MW53229-BOX_S2_001.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Zenithian_Shield"
+    },
+    {
+     "label": "Square Enix e-STORE",
+     "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "4gamer.net",
+     "url": "https://www.4gamer.net/games/377/G037707/20201016064/"
+    },
+    {
+     "label": "inside-games.jp",
+     "url": "https://www.inside-games.jp/article/2025/07/17/169566.html"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Zenithian_Shield",
+   "section": "Items",
+   "group": "Metallic Items Gallery Mini",
+   "order": 234
+  },
+  {
+   "id": "item-mini-liquid-metal-sword",
+   "name_ja": "ミニ はぐれメタルの剣",
+   "name_en": "Mini: Liquid Metal Sword",
+   "line": "items",
+   "variant": "Mini (keychain)",
+   "exclusive": null,
+   "first_release": "2020-11",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/8/MW53229-BOX_S2_002.jpg",
+   "notes": "Metallic Items Gallery Mini: keychain-size die-cast piece (zinc die-cast and iron, about 40–70 mm tall without the key ring). One of 6 pieces sold blind (one random piece per box; an 8-box BOX may not hold all 6). First released November 2020 (8-box BOX ¥7,600 + tax); re-run on the e-STORE 2025-08-23 (8-box BOX MW53229-BOX, ¥8,360).",
+   "aka": [
+    "Liquid Metal Sword keychain",
+    "はぐれメタルの剣 キーホルダー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/8/MW53229-BOX_S2_002.jpg",
+   "sources": [
+    {
+     "label": "Square Enix e-STORE",
+     "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "4gamer.net",
+     "url": "https://www.4gamer.net/games/377/G037707/20201016064/"
+    },
+    {
+     "label": "inside-games.jp",
+     "url": "https://www.inside-games.jp/article/2025/07/17/169566.html"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "section": "Items",
+   "group": "Metallic Items Gallery Mini",
+   "order": 235
+  },
+  {
+   "id": "item-mini-liquid-metal-shield",
+   "name_ja": "ミニ はぐれメタルの盾",
+   "name_en": "Mini: Liquid Metal Shield",
+   "line": "items",
+   "variant": "Mini (keychain)",
+   "exclusive": null,
+   "first_release": "2020-11",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/9/MW53229-BOX_S2_003.jpg",
+   "notes": "Metallic Items Gallery Mini: keychain-size die-cast piece (zinc die-cast and iron, about 40–70 mm tall without the key ring). One of 6 pieces sold blind (one random piece per box; an 8-box BOX may not hold all 6). First released November 2020 (8-box BOX ¥7,600 + tax); re-run on the e-STORE 2025-08-23 (8-box BOX MW53229-BOX, ¥8,360).",
+   "aka": [
+    "Liquid Metal Shield keychain",
+    "はぐれメタルの盾 キーホルダー"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/9/MW53229-BOX_S2_003.jpg",
+   "sources": [
+    {
+     "label": "Square Enix e-STORE",
+     "url": "https://store.jp.square-enix.com/estore/e/edragonquest-figure/"
+    },
+    {
+     "label": "4gamer.net",
+     "url": "https://www.4gamer.net/games/377/G037707/20201016064/"
+    },
+    {
+     "label": "inside-games.jp",
+     "url": "https://www.inside-games.jp/article/2025/07/17/169566.html"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-items-gallery/"
+    }
+   ],
+   "section": "Items",
+   "group": "Metallic Items Gallery Mini",
+   "order": 236
   }
  ]
 }

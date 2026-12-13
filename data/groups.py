@@ -90,5 +90,8 @@ GROUPS = [
                                  "item-zenithian-sword-shield-40th", "item-zenithian-armour-helm-40th",
                                  "item-zenithian-sword-gold-mcdonalds-2019",
                                  "item-zenithian-sword-movie-2020"]),
+        ("Metallic Items Gallery Mini", ["item-mini-loto-sword", "item-mini-loto-shield", "item-mini-zenithian-sword",
+                                         "item-mini-zenithian-shield", "item-mini-liquid-metal-sword",
+                                         "item-mini-liquid-metal-shield"]),
     ]),
 ]
