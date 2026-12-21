@@ -69,6 +69,11 @@
    "count": 4
   },
   {
+   "section": "Slime family",
+   "name": "Star slimes",
+   "count": 2
+  },
+  {
    "section": "Other monsters",
    "name": "Chimaeras",
    "count": 3
@@ -279,6 +284,16 @@
    "count": 4
   },
   {
+   "section": "Other monsters",
+   "name": "Platypunks",
+   "count": 3
+  },
+  {
+   "section": "Other monsters",
+   "name": "Goodybags",
+   "count": 2
+  },
+  {
    "section": "Items",
    "name": "Chest, keys & medal",
    "count": 8
@@ -324,7 +339,7 @@
   "bundle": "Bundled with a game or Blu-ray edition",
   "prize": "Prize / campaign only (never sold)"
  },
- "count": 236,
+ "count": 243,
  "figures": [
   {
    "id": "slime",
@@ -3826,6 +3841,98 @@
    "order": 73
   },
   {
+   "id": "sugarstar-slime",
+   "name_ja": "こんぺいとう",
+   "name_en": "Sugarstar slime",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531570",
+   "image": "https://www.1999.co.jp/itbig153/11531570.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥2,640, about W45×D28×H39 mm. One of the two Star Slimes first shown at Tokyo Game Show 2026. English name from Metal Dracky's guide.",
+   "aka": [
+    "Konpeito"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804158",
+     "msrp_jpy": 2640,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531570"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531570.jpg",
+   "sources": [
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531570"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "section": "Slime family",
+   "group": "Star slimes",
+   "order": 74
+  },
+  {
+   "id": "cosmic-candislime",
+   "name_ja": "コスモキャンディ",
+   "name_en": "Cosmic candislime",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531571",
+   "image": "https://www.1999.co.jp/itbig153/11531571.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥2,640, about W45×D28×H39 mm. The green Star Slime first shown at Tokyo Game Show 2026 (not the Cosmic chimaera). English name from Metal Dracky's guide.",
+   "aka": [
+    "Cosmo Candy"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804165",
+     "msrp_jpy": 2640,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531571"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531571.jpg",
+   "sources": [
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531571"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "section": "Slime family",
+   "group": "Star slimes",
+   "order": 75
+  },
+  {
    "id": "chimaera",
    "name_ja": "キメラ",
    "name_en": "Chimaera",
@@ -3887,7 +3994,7 @@
    "wiki": "https://dragon-quest.org/wiki/Chimaera",
    "section": "Other monsters",
    "group": "Chimaeras",
-   "order": 74
+   "order": 76
   },
   {
    "id": "star-chimaera",
@@ -3947,7 +4054,7 @@
    "wiki": "https://dragon-quest.org/wiki/Cosmic_chimaera",
    "section": "Other monsters",
    "group": "Chimaeras",
-   "order": 75
+   "order": 77
   },
   {
    "id": "metal-chimaera",
@@ -4004,7 +4111,7 @@
    "wiki": "https://dragon-quest.org/wiki/Metal_chimaera",
    "section": "Other monsters",
    "group": "Chimaeras",
-   "order": 76
+   "order": 78
   },
   {
    "id": "dracky",
@@ -4057,7 +4164,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dracky",
    "section": "Other monsters",
    "group": "Drackies",
-   "order": 77
+   "order": 79
   },
   {
    "id": "tundracky",
@@ -4094,7 +4201,7 @@
    "wiki": "https://dragon-quest.org/wiki/Tundracky",
    "section": "Other monsters",
    "group": "Drackies",
-   "order": 78
+   "order": 80
   },
   {
    "id": "drackyma",
@@ -4127,7 +4234,7 @@
    "wiki": "https://dragon-quest.org/wiki/Drackyma",
    "section": "Other monsters",
    "group": "Drackies",
-   "order": 79
+   "order": 81
   },
   {
    "id": "metal-dracky",
@@ -4175,7 +4282,7 @@
    ],
    "section": "Other monsters",
    "group": "Drackies",
-   "order": 80
+   "order": 82
   },
   {
    "id": "golem",
@@ -4232,7 +4339,7 @@
    "wiki": "https://dragon-quest.org/wiki/Golem",
    "section": "Other monsters",
    "group": "Golems",
-   "order": 81
+   "order": 83
   },
   {
    "id": "stoneman",
@@ -4291,7 +4398,7 @@
    "wiki": "https://dragon-quest.org/wiki/Stone_golem",
    "section": "Other monsters",
    "group": "Golems",
-   "order": 82
+   "order": 84
   },
   {
    "id": "goldman",
@@ -4350,7 +4457,7 @@
    "wiki": "https://dragon-quest.org/wiki/Gold_golem_(Recurring)",
    "section": "Other monsters",
    "group": "Golems",
-   "order": 83
+   "order": 85
   },
   {
    "id": "orochi",
@@ -4403,7 +4510,7 @@
    "wiki": "https://dragon-quest.org/wiki/Orochi",
    "section": "Other monsters",
    "group": "Hydras",
-   "order": 84
+   "order": 86
   },
   {
    "id": "king-hydra",
@@ -4440,7 +4547,7 @@
    "wiki": "https://dragon-quest.org/wiki/King_Hydra",
    "section": "Other monsters",
    "group": "Hydras",
-   "order": 85
+   "order": 87
   },
   {
    "id": "psaro",
@@ -4500,7 +4607,7 @@
    "wiki": "https://dragon-quest.org/wiki/Psaro_the_Manslayer",
    "section": "Other monsters",
    "group": "Psaro & Aamon",
-   "order": 86
+   "order": 88
   },
   {
    "id": "evil-priest",
@@ -4544,7 +4651,7 @@
    "wiki": "https://dragon-quest.org/wiki/Aamon",
    "section": "Other monsters",
    "group": "Psaro & Aamon",
-   "order": 87
+   "order": 89
   },
   {
    "id": "ultimate-evil-priest",
@@ -4596,7 +4703,7 @@
    "wiki": "https://dragon-quest.org/wiki/Aamon",
    "section": "Other monsters",
    "group": "Psaro & Aamon",
-   "order": 88
+   "order": 90
   },
   {
    "id": "hargon",
@@ -4645,7 +4752,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hargon",
    "section": "Other monsters",
    "group": "Hargon & Malroth",
-   "order": 89
+   "order": 91
   },
   {
    "id": "malroth-green",
@@ -4698,7 +4805,7 @@
    "wiki": "https://dragon-quest.org/wiki/Malroth",
    "section": "Other monsters",
    "group": "Hargon & Malroth",
-   "order": 90
+   "order": 92
   },
   {
    "id": "malroth-blue",
@@ -4739,7 +4846,7 @@
    "wiki": "https://dragon-quest.org/wiki/Malroth",
    "section": "Other monsters",
    "group": "Hargon & Malroth",
-   "order": 91
+   "order": 93
   },
   {
    "id": "rockbomb",
@@ -4792,7 +4899,7 @@
    "wiki": "https://dragon-quest.org/wiki/Rockbomb",
    "section": "Other monsters",
    "group": "Rocks",
-   "order": 92
+   "order": 94
   },
   {
    "id": "megazal-rock",
@@ -4835,7 +4942,7 @@
    "wiki": "https://dragon-quest.org/wiki/Bomboulder",
    "section": "Other monsters",
    "group": "Rocks",
-   "order": 93
+   "order": 95
   },
   {
    "id": "smile-rock",
@@ -4890,7 +4997,7 @@
    "wiki": "https://dragon-quest.org/wiki/Grinade",
    "section": "Other monsters",
    "group": "Rocks",
-   "order": 94
+   "order": 96
   },
   {
    "id": "aurora-under",
@@ -4944,7 +5051,7 @@
    ],
    "section": "Other monsters",
    "group": "Rocks",
-   "order": 95
+   "order": 97
   },
   {
    "id": "cursed-rock",
@@ -5001,7 +5108,7 @@
    "wiki": "https://dragon-quest.org/wiki/Cursed_rock",
    "section": "Other monsters",
    "group": "Rocks",
-   "order": 96
+   "order": 98
   },
   {
    "id": "mud-hand",
@@ -5052,7 +5159,7 @@
    "wiki": "https://dragon-quest.org/wiki/Muddy_hand",
    "section": "Other monsters",
    "group": "Hands",
-   "order": 97
+   "order": 99
   },
   {
    "id": "blood-hand",
@@ -5091,7 +5198,7 @@
    "wiki": "https://dragon-quest.org/wiki/Bloody_hand",
    "section": "Other monsters",
    "group": "Hands",
-   "order": 98
+   "order": 100
   },
   {
    "id": "metal-hand",
@@ -5130,7 +5237,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hardy_hand",
    "section": "Other monsters",
    "group": "Hands",
-   "order": 99
+   "order": 101
   },
   {
    "id": "shenron",
@@ -5182,7 +5289,7 @@
    "wiki": "https://dragon-quest.org/wiki/Xenlon",
    "section": "Other monsters",
    "group": "Serpents & Xenlon",
-   "order": 100
+   "order": 102
   },
   {
    "id": "sky-dragon",
@@ -5221,7 +5328,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ethereal_serpent",
    "section": "Other monsters",
    "group": "Serpents & Xenlon",
-   "order": 101
+   "order": 103
   },
   {
    "id": "snow-dragon",
@@ -5280,7 +5387,7 @@
    "wiki": "https://dragon-quest.org/wiki/Boreal_serpent",
    "section": "Other monsters",
    "group": "Serpents & Xenlon",
-   "order": 102
+   "order": 104
   },
   {
    "id": "baramos",
@@ -5333,7 +5440,7 @@
    "wiki": "https://dragon-quest.org/wiki/Baramos",
    "section": "Other monsters",
    "group": "Baramos",
-   "order": 103
+   "order": 105
   },
   {
    "id": "baramos-bros",
@@ -5388,7 +5495,7 @@
    "wiki": "https://dragon-quest.org/wiki/Soul_of_Baramos",
    "section": "Other monsters",
    "group": "Baramos",
-   "order": 104
+   "order": 106
   },
   {
    "id": "baramos-evil",
@@ -5423,7 +5530,7 @@
    "wiki": "https://dragon-quest.org/wiki/Baramonster",
    "section": "Other monsters",
    "group": "Baramos",
-   "order": 105
+   "order": 107
   },
   {
    "id": "dragonlord-human",
@@ -5475,7 +5582,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dragonlord",
    "section": "Other monsters",
    "group": "Dragonlord",
-   "order": 106
+   "order": 108
   },
   {
    "id": "dragonlord",
@@ -5526,7 +5633,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dragonlord",
    "section": "Other monsters",
    "group": "Dragonlord",
-   "order": 107
+   "order": 109
   },
   {
    "id": "dragonlord-human-40th",
@@ -5579,7 +5686,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dragonlord",
    "section": "Other monsters",
    "group": "Dragonlord",
-   "order": 108
+   "order": 110
   },
   {
    "id": "dragonlord-40th",
@@ -5632,7 +5739,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dragonlord",
    "section": "Other monsters",
    "group": "Dragonlord",
-   "order": 109
+   "order": 111
   },
   {
    "id": "dragonlord-fukubiki-black",
@@ -5665,7 +5772,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dragonlord",
    "section": "Other monsters",
    "group": "Dragonlord",
-   "order": 110
+   "order": 112
   },
   {
    "id": "zoma",
@@ -5722,7 +5829,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zoma",
    "section": "Other monsters",
    "group": "Zoma",
-   "order": 111
+   "order": 113
   },
   {
    "id": "zoma-cloak",
@@ -5777,7 +5884,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zoma",
    "section": "Other monsters",
    "group": "Zoma",
-   "order": 112
+   "order": 114
   },
   {
    "id": "nimzo",
@@ -5829,7 +5936,7 @@
    "wiki": "https://dragon-quest.org/wiki/Nimzo",
    "section": "Other monsters",
    "group": "Nimzo",
-   "order": 113
+   "order": 115
   },
   {
    "id": "metal-dragon",
@@ -5889,7 +5996,7 @@
    "wiki": "https://dragon-quest.org/wiki/Metal_dragon",
    "section": "Other monsters",
    "group": "Metal dragons",
-   "order": 114
+   "order": 116
   },
   {
    "id": "mecha-burn",
@@ -5925,7 +6032,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mechan-o'-wyrm",
    "section": "Other monsters",
    "group": "Metal dragons",
-   "order": 115
+   "order": 117
   },
   {
    "id": "ruffian",
@@ -5960,7 +6067,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hood",
    "section": "Other monsters",
    "group": "Robbin' 'Ood & hoods",
-   "order": 116
+   "order": 118
   },
   {
    "id": "kandar",
@@ -6016,7 +6123,7 @@
    "wiki": "https://dragon-quest.org/wiki/Robbin'_'Ood",
    "section": "Other monsters",
    "group": "Robbin' 'Ood & hoods",
-   "order": 117
+   "order": 119
   },
   {
    "id": "death-stalker",
@@ -6067,7 +6174,7 @@
    "wiki": "https://dragon-quest.org/wiki/Heavy_hood",
    "section": "Other monsters",
    "group": "Robbin' 'Ood & hoods",
-   "order": 118
+   "order": 120
   },
   {
    "id": "eliminator",
@@ -6126,7 +6233,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hoodlum",
    "section": "Other monsters",
    "group": "Robbin' 'Ood & hoods",
-   "order": 119
+   "order": 121
   },
   {
    "id": "chibi-kandar",
@@ -6156,7 +6263,7 @@
    ],
    "section": "Other monsters",
    "group": "Robbin' 'Ood & hoods",
-   "order": 120
+   "order": 122
   },
   {
    "id": "estark",
@@ -6216,7 +6323,7 @@
    "wiki": "https://dragon-quest.org/wiki/Estark",
    "section": "Other monsters",
    "group": "Estark",
-   "order": 121
+   "order": 123
   },
   {
    "id": "estark-blue",
@@ -6253,7 +6360,7 @@
    "wiki": "https://dragon-quest.org/wiki/Estark",
    "section": "Other monsters",
    "group": "Estark",
-   "order": 122
+   "order": 124
   },
   {
    "id": "hadlar",
@@ -6308,7 +6415,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hadlar",
    "section": "Other monsters",
    "group": "Adventure of Dai",
-   "order": 123
+   "order": 125
   },
   {
    "id": "crocodine",
@@ -6361,7 +6468,7 @@
    "wiki": "https://dragon-quest.org/wiki/Crocodine",
    "section": "Other monsters",
    "group": "Adventure of Dai",
-   "order": 124
+   "order": 126
   },
   {
    "id": "dragon",
@@ -6420,7 +6527,7 @@
    "wiki": "https://dragon-quest.org/wiki/Green_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 125
+   "order": 127
   },
   {
    "id": "darth-dragon",
@@ -6463,7 +6570,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dread_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 126
+   "order": 128
   },
   {
    "id": "keith-dragon",
@@ -6506,7 +6613,7 @@
    "wiki": "https://dragon-quest.org/wiki/Blue_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 127
+   "order": 129
   },
   {
    "id": "dragon-40th",
@@ -6559,7 +6666,7 @@
    "wiki": "https://dragon-quest.org/wiki/Green_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 128
+   "order": 130
   },
   {
    "id": "great-dragon",
@@ -6630,7 +6737,7 @@
    "wiki": "https://dragon-quest.org/wiki/Great_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 129
+   "order": 131
   },
   {
    "id": "black-dragon",
@@ -6667,7 +6774,7 @@
    "wiki": "https://dragon-quest.org/wiki/Black_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 130
+   "order": 132
   },
   {
    "id": "battle-great-dragon",
@@ -6704,7 +6811,7 @@
    "wiki": "https://dragon-quest.org/wiki/Great_dragon",
    "section": "Other monsters",
    "group": "Dragons",
-   "order": 131
+   "order": 133
   },
   {
    "id": "king-leo",
@@ -6759,7 +6866,7 @@
    "wiki": "https://dragon-quest.org/wiki/Marquis_de_L%C3%A9on",
    "section": "Other monsters",
    "group": "Marquis de Léon & Hellion",
-   "order": 132
+   "order": 134
   },
   {
    "id": "arm-lion",
@@ -6798,7 +6905,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hellion",
    "section": "Other monsters",
    "group": "Marquis de Léon & Hellion",
-   "order": 133
+   "order": 135
   },
   {
    "id": "silver-devil",
@@ -6860,7 +6967,7 @@
    "wiki": "https://dragon-quest.org/wiki/Silvapithecus",
    "section": "Other monsters",
    "group": "Silvapithecus & Pazuzu",
-   "order": 134
+   "order": 136
   },
   {
    "id": "bazuzu",
@@ -6899,7 +7006,7 @@
    "wiki": "https://dragon-quest.org/wiki/Pazuzu",
    "section": "Other monsters",
    "group": "Silvapithecus & Pazuzu",
-   "order": 135
+   "order": 137
   },
   {
    "id": "gigantes",
@@ -6952,7 +7059,7 @@
    "wiki": "https://dragon-quest.org/wiki/Gigantes",
    "section": "Other monsters",
    "group": "Gigantes & Atlas",
-   "order": 136
+   "order": 138
   },
   {
    "id": "atlas",
@@ -6989,7 +7096,7 @@
    "wiki": "https://dragon-quest.org/wiki/Atlas",
    "section": "Other monsters",
    "group": "Gigantes & Atlas",
-   "order": 137
+   "order": 139
   },
   {
    "id": "killing-machine",
@@ -7053,7 +7160,7 @@
    "wiki": "https://dragon-quest.org/wiki/Killing_machine",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 138
+   "order": 140
   },
   {
    "id": "type-g",
@@ -7124,7 +7231,7 @@
    "wiki": "https://dragon-quest.org/wiki/Type_G0",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 139
+   "order": 141
   },
   {
    "id": "metal-hunter",
@@ -7167,7 +7274,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hunter_mech",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 140
+   "order": 142
   },
   {
    "id": "battle-killing-machine",
@@ -7200,7 +7307,7 @@
    "wiki": "https://dragon-quest.org/wiki/Killing_machine",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 141
+   "order": 143
   },
   {
    "id": "killing-machine-2",
@@ -7267,7 +7374,7 @@
    "wiki": "https://dragon-quest.org/wiki/Overkilling_machine",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 142
+   "order": 144
   },
   {
    "id": "killer-majinga",
@@ -7333,7 +7440,7 @@
    "wiki": "https://dragon-quest.org/wiki/%C3%9Cberkilling_machine",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 143
+   "order": 145
   },
   {
    "id": "crimson-killing-machine",
@@ -7376,7 +7483,7 @@
    "wiki": "https://dragon-quest.org/wiki/Crimson_killing_machine",
    "section": "Other monsters",
    "group": "Killing machines",
-   "order": 144
+   "order": 146
   },
   {
    "id": "mimic",
@@ -7429,7 +7536,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mimic",
    "section": "Other monsters",
    "group": "Mimics",
-   "order": 145
+   "order": 147
   },
   {
    "id": "cannibox",
@@ -7466,7 +7573,7 @@
    "wiki": "https://dragon-quest.org/wiki/Cannibox",
    "section": "Other monsters",
    "group": "Mimics",
-   "order": 146
+   "order": 148
   },
   {
    "id": "battle-mimic",
@@ -7511,7 +7618,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mimic",
    "section": "Other monsters",
    "group": "Mimics",
-   "order": 147
+   "order": 149
   },
   {
    "id": "balzack",
@@ -7564,7 +7671,7 @@
    "wiki": "https://dragon-quest.org/wiki/Balzack",
    "section": "Other monsters",
    "group": "Balzack & Night clubber",
-   "order": 148
+   "order": 150
   },
   {
    "id": "boss-troll",
@@ -7604,7 +7711,7 @@
    "wiki": "https://dragon-quest.org/wiki/Night_clubber",
    "section": "Other monsters",
    "group": "Balzack & Night clubber",
-   "order": 149
+   "order": 151
   },
   {
    "id": "battle-rex",
@@ -7663,7 +7770,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hacksaurus",
    "section": "Other monsters",
    "group": "Saurus warriors",
-   "order": 150
+   "order": 152
   },
   {
    "id": "axe-dragon",
@@ -7722,7 +7829,7 @@
    "wiki": "https://dragon-quest.org/wiki/Axesaurus",
    "section": "Other monsters",
    "group": "Saurus warriors",
-   "order": 151
+   "order": 153
   },
   {
    "id": "tyrantosaurus",
@@ -7765,7 +7872,7 @@
    "wiki": "https://dragon-quest.org/wiki/Tyrantosaurus",
    "section": "Other monsters",
    "group": "Saurus warriors",
-   "order": 152
+   "order": 154
   },
   {
    "id": "mallet-mole",
@@ -7820,7 +7927,7 @@
    "wiki": "https://dragon-quest.org/wiki/Hammerhood",
    "section": "Other monsters",
    "group": "Hammerhoods & moles",
-   "order": 153
+   "order": 155
   },
   {
    "id": "brownie",
@@ -7857,7 +7964,7 @@
    "wiki": "https://dragon-quest.org/wiki/Brownie",
    "section": "Other monsters",
    "group": "Hammerhoods & moles",
-   "order": 154
+   "order": 156
   },
   {
    "id": "mischievous-mole",
@@ -7914,7 +8021,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mischievous_mole",
    "section": "Other monsters",
    "group": "Hammerhoods & moles",
-   "order": 155
+   "order": 157
   },
   {
    "id": "killer-scoop",
@@ -7953,7 +8060,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mad_mole",
    "section": "Other monsters",
    "group": "Hammerhoods & moles",
-   "order": 156
+   "order": 158
   },
   {
    "id": "watabou",
@@ -8008,7 +8115,7 @@
    "wiki": "https://dragon-quest.org/wiki/Fluffy",
    "section": "Other monsters",
    "group": "Fluffy & Scruffy",
-   "order": 157
+   "order": 159
   },
   {
    "id": "warubou",
@@ -8063,7 +8170,7 @@
    "wiki": "https://dragon-quest.org/wiki/Scruffy",
    "section": "Other monsters",
    "group": "Fluffy & Scruffy",
-   "order": 158
+   "order": 160
   },
   {
    "id": "scruffy-dqmsl10",
@@ -8102,7 +8209,7 @@
    "wiki": "https://dragon-quest.org/wiki/Scruffy",
    "section": "Other monsters",
    "group": "Fluffy & Scruffy",
-   "order": 159
+   "order": 161
   },
   {
    "id": "big-eye",
@@ -8154,7 +8261,7 @@
    "wiki": "https://dragon-quest.org/wiki/Winky",
    "section": "Other monsters",
    "group": "Winky & Peeper",
-   "order": 160
+   "order": 162
   },
   {
    "id": "big-eye-critical",
@@ -8189,7 +8296,7 @@
    "wiki": "https://dragon-quest.org/wiki/Winky",
    "section": "Other monsters",
    "group": "Winky & Peeper",
-   "order": 161
+   "order": 163
   },
   {
    "id": "spectet",
@@ -8240,7 +8347,7 @@
    "wiki": "https://dragon-quest.org/wiki/Peeper",
    "section": "Other monsters",
    "group": "Winky & Peeper",
-   "order": 162
+   "order": 164
   },
   {
    "id": "demon-knight",
@@ -8304,7 +8411,7 @@
    "wiki": "https://dragon-quest.org/wiki/Knight_aberrant",
    "section": "Other monsters",
    "group": "Knights & armour",
-   "order": 163
+   "order": 165
   },
   {
    "id": "white-rose-knight",
@@ -8342,7 +8449,7 @@
    ],
    "section": "Other monsters",
    "group": "Knights & armour",
-   "order": 164
+   "order": 166
   },
   {
    "id": "restless-armour",
@@ -8395,7 +8502,7 @@
    "wiki": "https://dragon-quest.org/wiki/Restless_armour",
    "section": "Other monsters",
    "group": "Knights & armour",
-   "order": 165
+   "order": 167
   },
   {
    "id": "psaro-knight",
@@ -8459,7 +8566,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sir_Roseguardin",
    "section": "Other monsters",
    "group": "Knights & armour",
-   "order": 166
+   "order": 168
   },
   {
    "id": "killer-armour",
@@ -8510,7 +8617,7 @@
    "wiki": "https://dragon-quest.org/wiki/Lethal_armour",
    "section": "Other monsters",
    "group": "Knights & armour",
-   "order": 167
+   "order": 169
   },
   {
    "id": "baby-satan",
@@ -8565,7 +8672,7 @@
    "wiki": "https://dragon-quest.org/wiki/Imp",
    "section": "Other monsters",
    "group": "Imps",
-   "order": 168
+   "order": 170
   },
   {
    "id": "tsukaima",
@@ -8604,7 +8711,7 @@
    "wiki": "https://dragon-quest.org/wiki/Wimp",
    "section": "Other monsters",
    "group": "Imps",
-   "order": 169
+   "order": 171
   },
   {
    "id": "mini-demon",
@@ -8661,7 +8768,7 @@
    "wiki": "https://dragon-quest.org/wiki/Minidemon",
    "section": "Other monsters",
    "group": "Imps",
-   "order": 170
+   "order": 172
   },
   {
    "id": "almiraj",
@@ -8716,7 +8823,7 @@
    "wiki": "https://dragon-quest.org/wiki/Spiked_hare",
    "section": "Other monsters",
    "group": "Hares",
-   "order": 171
+   "order": 173
   },
   {
    "id": "horned-rabbit",
@@ -8751,7 +8858,7 @@
    "wiki": "https://dragon-quest.org/wiki/Bunicorn",
    "section": "Other monsters",
    "group": "Hares",
-   "order": 172
+   "order": 174
   },
   {
    "id": "raven",
@@ -8806,7 +8913,7 @@
    "wiki": "https://dragon-quest.org/wiki/Stark_raven",
    "section": "Other monsters",
    "group": "Ravens",
-   "order": 173
+   "order": 175
   },
   {
    "id": "death-flutter",
@@ -8841,7 +8948,7 @@
    "wiki": "https://dragon-quest.org/wiki/Raven_lunatic",
    "section": "Other monsters",
    "group": "Ravens",
-   "order": 174
+   "order": 176
   },
   {
    "id": "ramia",
@@ -8896,7 +9003,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ramia",
    "section": "Other monsters",
    "group": "Ramia",
-   "order": 175
+   "order": 177
   },
   {
    "id": "belial",
@@ -8933,7 +9040,7 @@
    "wiki": "https://dragon-quest.org/wiki/Belial",
    "section": "Other monsters",
    "group": "Belial",
-   "order": 176
+   "order": 178
   },
   {
    "id": "archdemon",
@@ -8990,7 +9097,7 @@
    "wiki": "https://dragon-quest.org/wiki/Archdemon",
    "section": "Other monsters",
    "group": "Archdemons",
-   "order": 177
+   "order": 179
   },
   {
    "id": "desert-demon",
@@ -9045,7 +9152,7 @@
    "wiki": "https://dragon-quest.org/wiki/Dessert_demon",
    "section": "Other monsters",
    "group": "Archdemons",
-   "order": 178
+   "order": 180
   },
   {
    "id": "orc",
@@ -9086,7 +9193,7 @@
    "wiki": "https://dragon-quest.org/wiki/Orc",
    "section": "Other monsters",
    "group": "Orcs",
-   "order": 179
+   "order": 181
   },
   {
    "id": "orc-king",
@@ -9127,7 +9234,7 @@
    "wiki": "https://dragon-quest.org/wiki/Orc_king",
    "section": "Other monsters",
    "group": "Orcs",
-   "order": 180
+   "order": 182
   },
   {
    "id": "gold-orc",
@@ -9162,7 +9269,7 @@
    "wiki": "https://dragon-quest.org/wiki/Orc_chieftain",
    "section": "Other monsters",
    "group": "Orcs",
-   "order": 181
+   "order": 183
   },
   {
    "id": "jigoku-no-tsukai",
@@ -9205,7 +9312,7 @@
    "wiki": "https://dragon-quest.org/wiki/Whackolyte",
    "section": "Other monsters",
    "group": "Wrecktor & Whackolyte",
-   "order": 182
+   "order": 184
   },
   {
    "id": "evil-shinkan",
@@ -9248,7 +9355,7 @@
    "wiki": "https://dragon-quest.org/wiki/Wrecktor_(Recurring)",
    "section": "Other monsters",
    "group": "Wrecktor & Whackolyte",
-   "order": 183
+   "order": 185
   },
   {
    "id": "lycant-mamul",
@@ -9299,7 +9406,7 @@
    "wiki": "https://dragon-quest.org/wiki/Scarewolf",
    "section": "Other monsters",
    "group": "Werewolves",
-   "order": 184
+   "order": 186
   },
   {
    "id": "lycant",
@@ -9350,7 +9457,7 @@
    "wiki": "https://dragon-quest.org/wiki/Bewarewolf",
    "section": "Other monsters",
    "group": "Werewolves",
-   "order": 185
+   "order": 187
   },
   {
    "id": "killer-lycant",
@@ -9389,7 +9496,7 @@
    "wiki": "https://dragon-quest.org/wiki/Tearwolf",
    "section": "Other monsters",
    "group": "Werewolves",
-   "order": 186
+   "order": 188
   },
   {
    "id": "giant-scorpion",
@@ -9432,7 +9539,7 @@
    "wiki": "https://dragon-quest.org/wiki/Scorpion",
    "section": "Other monsters",
    "group": "Scorpions",
-   "order": 187
+   "order": 189
   },
   {
    "id": "iron-scorpion",
@@ -9473,7 +9580,7 @@
    "wiki": "https://dragon-quest.org/wiki/Iron_scorpion",
    "section": "Other monsters",
    "group": "Scorpions",
-   "order": 188
+   "order": 190
   },
   {
    "id": "death-scorpion",
@@ -9512,7 +9619,7 @@
    "wiki": "https://dragon-quest.org/wiki/Death_scorpion",
    "section": "Other monsters",
    "group": "Scorpions",
-   "order": 189
+   "order": 191
   },
   {
    "id": "ghost",
@@ -9553,7 +9660,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ghost",
    "section": "Other monsters",
    "group": "Ghosts",
-   "order": 190
+   "order": 192
   },
   {
    "id": "metro-ghost",
@@ -9596,7 +9703,7 @@
    "wiki": "https://dragon-quest.org/wiki/Fightgeist",
    "section": "Other monsters",
    "group": "Ghosts",
-   "order": 191
+   "order": 193
   },
   {
    "id": "hell-ghost",
@@ -9631,7 +9738,7 @@
    "wiki": "https://dragon-quest.org/wiki/Spitegeist",
    "section": "Other monsters",
    "group": "Ghosts",
-   "order": 192
+   "order": 194
   },
   {
    "id": "orgodemir",
@@ -9688,7 +9795,7 @@
    "wiki": "https://dragon-quest.org/wiki/Orgodemir",
    "section": "Other monsters",
    "group": "Orgodemir",
-   "order": 193
+   "order": 195
   },
   {
    "id": "hellbaum",
@@ -9747,7 +9854,7 @@
    "wiki": "https://dragon-quest.org/wiki/Malign_vine",
    "section": "Other monsters",
    "group": "Malign vines",
-   "order": 194
+   "order": 196
   },
   {
    "id": "hellbaum-roots-set",
@@ -9784,7 +9891,7 @@
    "wiki": "https://dragon-quest.org/wiki/Malign_vine",
    "section": "Other monsters",
    "group": "Malign vines",
-   "order": 195
+   "order": 197
   },
   {
    "id": "rose-butler",
@@ -9843,7 +9950,7 @@
    "wiki": "https://dragon-quest.org/wiki/Gripevine",
    "section": "Other monsters",
    "group": "Malign vines",
-   "order": 196
+   "order": 198
   },
   {
    "id": "evil-plant",
@@ -9882,7 +9989,253 @@
    "wiki": "https://dragon-quest.org/wiki/Gourdzilla",
    "section": "Other monsters",
    "group": "Malign vines",
-   "order": 197
+   "order": 199
+  },
+  {
+   "id": "platypunk",
+   "name_ja": "ももんじゃ",
+   "name_en": "Platypunk",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531572",
+   "image": "https://www.1999.co.jp/itbig153/11531572.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide.",
+   "aka": [
+    "Momonja"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804110",
+     "msrp_jpy": 3300,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531572"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531572.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Platypunk"
+    },
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531572"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Platypunk",
+   "section": "Other monsters",
+   "group": "Platypunks",
+   "order": 200
+  },
+  {
+   "id": "platypunk-sage",
+   "name_ja": "セージももんじゃ",
+   "name_en": "Platypunk the sage",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531574",
+   "image": "https://www.1999.co.jp/itbig153/11531574.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide.",
+   "aka": [
+    "Sage Momonja"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804134",
+     "msrp_jpy": 3300,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531574"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531574.jpg",
+   "sources": [
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531574"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "section": "Other monsters",
+   "group": "Platypunks",
+   "order": 201
+  },
+  {
+   "id": "platypunk-mage",
+   "name_ja": "メイジももんじゃ",
+   "name_en": "Crack-billed platypunk",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531573",
+   "image": "https://www.1999.co.jp/itbig153/11531573.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide.",
+   "aka": [
+    "Mage Momonja"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804127",
+     "msrp_jpy": 3300,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531573"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531573.jpg",
+   "sources": [
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531573"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "section": "Other monsters",
+   "group": "Platypunks",
+   "order": 202
+  },
+  {
+   "id": "goodybag",
+   "name_ja": "おどるほうせき",
+   "name_en": "Goodybag",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531569",
+   "image": "https://www.1999.co.jp/itbig153/11531569.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,850, about W52×D52×H44 mm. English name from Metal Dracky's guide.",
+   "aka": [
+    "Odoru Houseki",
+    "Dancing jewel"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804103",
+     "msrp_jpy": 3850,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531569"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531569.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Goodybag"
+    },
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531569"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Goodybag",
+   "section": "Other monsters",
+   "group": "Goodybags",
+   "order": 203
+  },
+  {
+   "id": "bag-o-laughs",
+   "name_ja": "わらいぶくろ",
+   "name_en": "Bag o' laughs",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": null,
+   "first_release": "2027-08",
+   "hs_id": "11531568",
+   "image": "https://www.1999.co.jp/itbig153/11531568.jpg",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W48×D37×H44 mm. English name from Metal Dracky's guide.",
+   "aka": [
+    "Warai Bukuro"
+   ],
+   "releases": [
+    {
+     "jan": "4988601804097",
+     "msrp_jpy": 3300,
+     "date": "2027-08",
+     "kind": null,
+     "source": "hobbysearch"
+    }
+   ],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, via Hobby Search)",
+    "url": "https://www.1999.co.jp/11531568"
+   },
+   "remote_image": "https://www.1999.co.jp/itbig153/11531568.jpg",
+   "sources": [
+    {
+     "label": "Dragon Quest Wiki",
+     "url": "https://dragon-quest.org/wiki/Bag_o'_laughs"
+    },
+    {
+     "label": "Hobby Search",
+     "url": "https://www.1999.co.jp/11531568"
+    },
+    {
+     "label": "Sootang",
+     "url": "https://www.sootang.jp/collections/series_metalic-monsters-garelly"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "wiki": "https://dragon-quest.org/wiki/Bag_o'_laughs",
+   "section": "Other monsters",
+   "group": "Goodybags",
+   "order": 204
   },
   {
    "id": "item-treasure-chest",
@@ -9931,7 +10284,7 @@
    "wiki": "https://dragon-quest.org/wiki/Treasure_chest",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 198
+   "order": 205
   },
   {
    "id": "item-mini-medal",
@@ -9968,7 +10321,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mini_medal",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 199
+   "order": 206
   },
   {
    "id": "item-magic-key",
@@ -10013,7 +10366,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 200
+   "order": 207
   },
   {
    "id": "item-magic-key-2027",
@@ -10046,7 +10399,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 201
+   "order": 208
   },
   {
    "id": "item-thiefs-key",
@@ -10081,7 +10434,7 @@
    "wiki": "https://dragon-quest.org/wiki/Thief's_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 202
+   "order": 209
   },
   {
    "id": "item-ultimate-key",
@@ -10130,7 +10483,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 203
+   "order": 210
   },
   {
    "id": "item-ultimate-key-2027",
@@ -10175,7 +10528,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 204
+   "order": 211
   },
   {
    "id": "item-ultimate-key-zoma-2018",
@@ -10216,7 +10569,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 205
+   "order": 212
   },
   {
    "id": "item-sage-stone",
@@ -10249,7 +10602,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sage's_stone",
    "section": "Items",
    "group": "Key items",
-   "order": 206
+   "order": 213
   },
   {
    "id": "item-book-of-satori",
@@ -10282,7 +10635,7 @@
    "wiki": "https://dragon-quest.org/wiki/Words_of_Wisdom",
    "section": "Items",
    "group": "Key items",
-   "order": 207
+   "order": 214
   },
   {
    "id": "item-sun-stone",
@@ -10315,7 +10668,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sunstone",
    "section": "Items",
    "group": "Key items",
-   "order": 208
+   "order": 215
   },
   {
    "id": "item-staff-of-rain",
@@ -10348,7 +10701,7 @@
    "wiki": "https://dragon-quest.org/wiki/Staff_of_Rain",
    "section": "Items",
    "group": "Key items",
-   "order": 209
+   "order": 216
   },
   {
    "id": "item-rainbow-drop",
@@ -10381,7 +10734,7 @@
    "wiki": "https://dragon-quest.org/wiki/Rainbow_Drop",
    "section": "Items",
    "group": "Key items",
-   "order": 210
+   "order": 217
   },
   {
    "id": "item-token-of-loto",
@@ -10414,7 +10767,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mark_of_Erdrick",
    "section": "Items",
    "group": "Key items",
-   "order": 211
+   "order": 218
   },
   {
    "id": "item-mirror-of-ra",
@@ -10447,7 +10800,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ra's_Mirror",
    "section": "Items",
    "group": "Key items",
-   "order": 212
+   "order": 219
   },
   {
    "id": "item-orbs-red-green",
@@ -10480,7 +10833,7 @@
    "wiki": "https://dragon-quest.org/wiki/Red_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 213
+   "order": 220
   },
   {
    "id": "item-orbs-blue-purple",
@@ -10513,7 +10866,7 @@
    "wiki": "https://dragon-quest.org/wiki/Blue_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 214
+   "order": 221
   },
   {
    "id": "item-orbs-silver-yellow",
@@ -10546,7 +10899,7 @@
    "wiki": "https://dragon-quest.org/wiki/Silver_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 215
+   "order": 222
   },
   {
    "id": "item-medicinal-herb",
@@ -10591,7 +10944,7 @@
    "wiki": "https://dragon-quest.org/wiki/Medicinal_herb",
    "section": "Items",
    "group": "Consumables",
-   "order": 216
+   "order": 223
   },
   {
    "id": "item-chimaera-wing",
@@ -10628,7 +10981,7 @@
    "wiki": "https://dragon-quest.org/wiki/Chimaera_wing",
    "section": "Items",
    "group": "Consumables",
-   "order": 217
+   "order": 224
   },
   {
    "id": "item-magic-water",
@@ -10665,7 +11018,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_water",
    "section": "Items",
    "group": "Consumables",
-   "order": 218
+   "order": 225
   },
   {
    "id": "item-loto-sword-shield",
@@ -10698,7 +11051,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 219
+   "order": 226
   },
   {
    "id": "item-loto-armour-helm",
@@ -10743,7 +11096,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Armour",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 220
+   "order": 227
   },
   {
    "id": "item-loto-sword-shield-35th",
@@ -10776,7 +11129,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 221
+   "order": 228
   },
   {
    "id": "item-loto-sword-shield-40th",
@@ -10817,7 +11170,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 222
+   "order": 229
   },
   {
    "id": "item-loto-armour-helm-40th",
@@ -10858,7 +11211,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Armour",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 223
+   "order": 230
   },
   {
    "id": "item-mcdonalds-dual-swords-2018",
@@ -10896,7 +11249,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 224
+   "order": 231
   },
   {
    "id": "item-zenithian-sword-shield",
@@ -10929,7 +11282,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 225
+   "order": 232
   },
   {
    "id": "item-zenithian-armour-helm",
@@ -10962,7 +11315,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 226
+   "order": 233
   },
   {
    "id": "item-zenithian-sword-shield-40th",
@@ -10995,7 +11348,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 227
+   "order": 234
   },
   {
    "id": "item-zenithian-armour-helm-40th",
@@ -11028,7 +11381,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 228
+   "order": 235
   },
   {
    "id": "item-zenithian-sword-gold-mcdonalds-2019",
@@ -11065,7 +11418,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 229
+   "order": 236
   },
   {
    "id": "item-zenithian-sword-movie-2020",
@@ -11102,7 +11455,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 230
+   "order": 237
   },
   {
    "id": "item-mini-loto-sword",
@@ -11150,7 +11503,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 231
+   "order": 238
   },
   {
    "id": "item-mini-loto-shield",
@@ -11198,7 +11551,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Shield",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 232
+   "order": 239
   },
   {
    "id": "item-mini-zenithian-sword",
@@ -11246,7 +11599,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 233
+   "order": 240
   },
   {
    "id": "item-mini-zenithian-shield",
@@ -11294,7 +11647,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Shield",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 234
+   "order": 241
   },
   {
    "id": "item-mini-liquid-metal-sword",
@@ -11337,7 +11690,7 @@
    ],
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 235
+   "order": 242
   },
   {
    "id": "item-mini-liquid-metal-shield",
@@ -11380,7 +11733,7 @@
    ],
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 236
+   "order": 243
   }
  ]
 }

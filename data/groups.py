@@ -27,6 +27,7 @@ GROUPS = [
         ("Slamichi", ["slamichi", "slamichi-astron", "slamichi-happy-yellow", "slamichi-yoshinoya"]),
         ("Sweets slimes", ["slime-coronet", "pasty-pastry"]),
         ("Slime knights", ["slime-knight", "metal-rider", "heart-knight", "slime-knight-35th"]),
+        ("Star slimes", ["sugarstar-slime", "cosmic-candislime"]),
     ]),
     ("Other monsters", [
         ("Chimaeras", ["chimaera", "star-chimaera", "metal-chimaera"]),
@@ -75,6 +76,8 @@ GROUPS = [
         ("Ghosts", ["ghost", "metro-ghost", "hell-ghost"]),
         ("Orgodemir", ["orgodemir"]),
         ("Malign vines", ["hellbaum", "hellbaum-roots-set", "rose-butler", "evil-plant"]),
+        ("Platypunks", ["platypunk", "platypunk-sage", "platypunk-mage"]),
+        ("Goodybags", ["goodybag", "bag-o-laughs"]),
     ]),
     ("Items", [
         ("Chest, keys & medal", ["item-treasure-chest", "item-mini-medal", "item-magic-key", "item-magic-key-2027", "item-thiefs-key", "item-ultimate-key", "item-ultimate-key-2027",
