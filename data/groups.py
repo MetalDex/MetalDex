@@ -76,7 +76,7 @@ GROUPS = [
         ("Ghosts", ["ghost", "metro-ghost", "hell-ghost"]),
         ("Orgodemir", ["orgodemir"]),
         ("Malign vines", ["hellbaum", "hellbaum-roots-set", "rose-butler", "evil-plant"]),
-        ("Platypunks", ["platypunk", "platypunk-sage", "platypunk-mage"]),
+        ("Platypunks", ["platypunk", "platypunk-sage", "platypunk-mage", "splatypunk"]),
         ("Goodybags", ["goodybag", "bag-o-laughs"]),
     ]),
     ("Items", [

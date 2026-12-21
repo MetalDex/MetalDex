@@ -286,7 +286,7 @@
   {
    "section": "Other monsters",
    "name": "Platypunks",
-   "count": 3
+   "count": 4
   },
   {
    "section": "Other monsters",
@@ -339,7 +339,7 @@
   "bundle": "Bundled with a game or Blu-ray edition",
   "prize": "Prize / campaign only (never sold)"
  },
- "count": 243,
+ "count": 244,
  "figures": [
   {
    "id": "slime",
@@ -3847,10 +3847,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531570",
    "image": "https://www.1999.co.jp/itbig153/11531570.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥2,640, about W45×D28×H39 mm. One of the two Star Slimes first shown at Tokyo Game Show 2026. English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥2,640, about W45×D28×H39 mm. One of the two Star Slimes first shown at Tokyo Game Show 2026. English name from Metal Dracky's guide. Square Enix e-STORE (MW36311) gives the release date as 2027-08-10.",
    "aka": [
     "Konpeito"
    ],
@@ -3858,7 +3858,7 @@
     {
      "jan": "4988601804158",
      "msrp_jpy": 2640,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -3880,6 +3880,10 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36311/"
     }
    ],
    "section": "Slime family",
@@ -3893,10 +3897,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531571",
    "image": "https://www.1999.co.jp/itbig153/11531571.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥2,640, about W45×D28×H39 mm. The green Star Slime first shown at Tokyo Game Show 2026 (not the Cosmic chimaera). English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥2,640, about W45×D28×H39 mm. The green Star Slime first shown at Tokyo Game Show 2026 (not the Cosmic chimaera). English name from Metal Dracky's guide. Square Enix e-STORE (MW36312) gives the release date as 2027-08-10.",
    "aka": [
     "Cosmo Candy"
    ],
@@ -3904,7 +3908,7 @@
     {
      "jan": "4988601804165",
      "msrp_jpy": 2640,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -3926,6 +3930,10 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36312/"
     }
    ],
    "section": "Slime family",
@@ -9998,10 +10006,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531572",
    "image": "https://www.1999.co.jp/itbig153/11531572.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide. Square Enix e-STORE (MW36307) gives the release date as 2027-08-10.",
    "aka": [
     "Momonja"
    ],
@@ -10009,7 +10017,7 @@
     {
      "jan": "4988601804110",
      "msrp_jpy": 3300,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -10035,6 +10043,10 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36307/"
     }
    ],
    "wiki": "https://dragon-quest.org/wiki/Platypunk",
@@ -10049,10 +10061,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531574",
    "image": "https://www.1999.co.jp/itbig153/11531574.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide. Square Enix e-STORE (MW36309) gives the release date as 2027-08-10.",
    "aka": [
     "Sage Momonja"
    ],
@@ -10060,7 +10072,7 @@
     {
      "jan": "4988601804134",
      "msrp_jpy": 3300,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -10082,6 +10094,10 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36309/"
     }
    ],
    "section": "Other monsters",
@@ -10095,10 +10111,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531573",
    "image": "https://www.1999.co.jp/itbig153/11531573.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W60×D43×H42 mm. English name from Metal Dracky's guide. Square Enix e-STORE (MW36308) gives the release date as 2027-08-10.",
    "aka": [
     "Mage Momonja"
    ],
@@ -10106,7 +10122,7 @@
     {
      "jan": "4988601804127",
      "msrp_jpy": 3300,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -10128,11 +10144,49 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36308/"
     }
    ],
    "section": "Other monsters",
    "group": "Platypunks",
    "order": 202
+  },
+  {
+   "id": "splatypunk",
+   "name_ja": "ダックスビル",
+   "name_en": "Splatypunk",
+   "line": "mmg",
+   "variant": null,
+   "exclusive": "official-shop",
+   "first_release": "2027-08-10",
+   "hs_id": null,
+   "image": "https://store.jp.square-enix.com/img/goods/S/MW36310_00S.jpg",
+   "notes": "Announced December 2026; official-shop exclusive (Square Enix e-STORE MW36310, ARTNIA and events), pre-order ¥3,300 (tax incl.), release 2027-08-10, about W60×D43×H42 mm. Not listed by Hobby Search or Sootang. English name from Metal Dracky's guide.",
+   "aka": [
+    "Dacksbill"
+   ],
+   "releases": [],
+   "image_credit": {
+    "label": "© ARMOR PROJECT/BIRD STUDIO/SQUARE ENIX (official photo, Square Enix e-STORE)",
+    "url": "https://store.jp.square-enix.com/"
+   },
+   "remote_image": "https://store.jp.square-enix.com/img/goods/S/MW36310_00S.jpg",
+   "sources": [
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36310/"
+    },
+    {
+     "label": "metalfigurecollector.com",
+     "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    }
+   ],
+   "section": "Other monsters",
+   "group": "Platypunks",
+   "order": 203
   },
   {
    "id": "goodybag",
@@ -10141,10 +10195,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531569",
    "image": "https://www.1999.co.jp/itbig153/11531569.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,850, about W52×D52×H44 mm. English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,850, about W52×D52×H44 mm. English name from Metal Dracky's guide. Square Enix e-STORE (MW36306) gives the release date as 2027-08-10.",
    "aka": [
     "Odoru Houseki",
     "Dancing jewel"
@@ -10153,7 +10207,7 @@
     {
      "jan": "4988601804103",
      "msrp_jpy": 3850,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -10179,12 +10233,16 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36306/"
     }
    ],
    "wiki": "https://dragon-quest.org/wiki/Goodybag",
    "section": "Other monsters",
    "group": "Goodybags",
-   "order": 203
+   "order": 204
   },
   {
    "id": "bag-o-laughs",
@@ -10193,10 +10251,10 @@
    "line": "mmg",
    "variant": null,
    "exclusive": null,
-   "first_release": "2027-08",
+   "first_release": "2027-08-10",
    "hs_id": "11531568",
    "image": "https://www.1999.co.jp/itbig153/11531568.jpg",
-   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W48×D37×H44 mm. English name from Metal Dracky's guide.",
+   "notes": "Announced December 2026; Hobby Search and Sootang take pre-orders for August (expected August 2027), list price ¥3,300, about W48×D37×H44 mm. English name from Metal Dracky's guide. Square Enix e-STORE (MW36305) gives the release date as 2027-08-10.",
    "aka": [
     "Warai Bukuro"
    ],
@@ -10204,7 +10262,7 @@
     {
      "jan": "4988601804097",
      "msrp_jpy": 3300,
-     "date": "2027-08",
+     "date": "2027-08-10",
      "kind": null,
      "source": "hobbysearch"
     }
@@ -10230,12 +10288,16 @@
     {
      "label": "metalfigurecollector.com",
      "url": "https://metalfigurecollector.com/dragon-quest-metallic-monsters-gallery/"
+    },
+    {
+     "label": "store.jp.square-enix.com",
+     "url": "https://store.jp.square-enix.com/estore/g/gMW36305/"
     }
    ],
    "wiki": "https://dragon-quest.org/wiki/Bag_o'_laughs",
    "section": "Other monsters",
    "group": "Goodybags",
-   "order": 204
+   "order": 205
   },
   {
    "id": "item-treasure-chest",
@@ -10284,7 +10346,7 @@
    "wiki": "https://dragon-quest.org/wiki/Treasure_chest",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 205
+   "order": 206
   },
   {
    "id": "item-mini-medal",
@@ -10321,7 +10383,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mini_medal",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 206
+   "order": 207
   },
   {
    "id": "item-magic-key",
@@ -10366,7 +10428,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 207
+   "order": 208
   },
   {
    "id": "item-magic-key-2027",
@@ -10399,7 +10461,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 208
+   "order": 209
   },
   {
    "id": "item-thiefs-key",
@@ -10434,7 +10496,7 @@
    "wiki": "https://dragon-quest.org/wiki/Thief's_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 209
+   "order": 210
   },
   {
    "id": "item-ultimate-key",
@@ -10483,7 +10545,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 210
+   "order": 211
   },
   {
    "id": "item-ultimate-key-2027",
@@ -10528,7 +10590,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 211
+   "order": 212
   },
   {
    "id": "item-ultimate-key-zoma-2018",
@@ -10569,7 +10631,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ultimate_Key",
    "section": "Items",
    "group": "Chest, keys & medal",
-   "order": 212
+   "order": 213
   },
   {
    "id": "item-sage-stone",
@@ -10602,7 +10664,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sage's_stone",
    "section": "Items",
    "group": "Key items",
-   "order": 213
+   "order": 214
   },
   {
    "id": "item-book-of-satori",
@@ -10635,7 +10697,7 @@
    "wiki": "https://dragon-quest.org/wiki/Words_of_Wisdom",
    "section": "Items",
    "group": "Key items",
-   "order": 214
+   "order": 215
   },
   {
    "id": "item-sun-stone",
@@ -10668,7 +10730,7 @@
    "wiki": "https://dragon-quest.org/wiki/Sunstone",
    "section": "Items",
    "group": "Key items",
-   "order": 215
+   "order": 216
   },
   {
    "id": "item-staff-of-rain",
@@ -10701,7 +10763,7 @@
    "wiki": "https://dragon-quest.org/wiki/Staff_of_Rain",
    "section": "Items",
    "group": "Key items",
-   "order": 216
+   "order": 217
   },
   {
    "id": "item-rainbow-drop",
@@ -10734,7 +10796,7 @@
    "wiki": "https://dragon-quest.org/wiki/Rainbow_Drop",
    "section": "Items",
    "group": "Key items",
-   "order": 217
+   "order": 218
   },
   {
    "id": "item-token-of-loto",
@@ -10767,7 +10829,7 @@
    "wiki": "https://dragon-quest.org/wiki/Mark_of_Erdrick",
    "section": "Items",
    "group": "Key items",
-   "order": 218
+   "order": 219
   },
   {
    "id": "item-mirror-of-ra",
@@ -10800,7 +10862,7 @@
    "wiki": "https://dragon-quest.org/wiki/Ra's_Mirror",
    "section": "Items",
    "group": "Key items",
-   "order": 219
+   "order": 220
   },
   {
    "id": "item-orbs-red-green",
@@ -10833,7 +10895,7 @@
    "wiki": "https://dragon-quest.org/wiki/Red_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 220
+   "order": 221
   },
   {
    "id": "item-orbs-blue-purple",
@@ -10866,7 +10928,7 @@
    "wiki": "https://dragon-quest.org/wiki/Blue_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 221
+   "order": 222
   },
   {
    "id": "item-orbs-silver-yellow",
@@ -10899,7 +10961,7 @@
    "wiki": "https://dragon-quest.org/wiki/Silver_Orb",
    "section": "Items",
    "group": "Orbs",
-   "order": 222
+   "order": 223
   },
   {
    "id": "item-medicinal-herb",
@@ -10944,7 +11006,7 @@
    "wiki": "https://dragon-quest.org/wiki/Medicinal_herb",
    "section": "Items",
    "group": "Consumables",
-   "order": 223
+   "order": 224
   },
   {
    "id": "item-chimaera-wing",
@@ -10981,7 +11043,7 @@
    "wiki": "https://dragon-quest.org/wiki/Chimaera_wing",
    "section": "Items",
    "group": "Consumables",
-   "order": 224
+   "order": 225
   },
   {
    "id": "item-magic-water",
@@ -11018,7 +11080,7 @@
    "wiki": "https://dragon-quest.org/wiki/Magic_water",
    "section": "Items",
    "group": "Consumables",
-   "order": 225
+   "order": 226
   },
   {
    "id": "item-loto-sword-shield",
@@ -11051,7 +11113,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 226
+   "order": 227
   },
   {
    "id": "item-loto-armour-helm",
@@ -11096,7 +11158,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Armour",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 227
+   "order": 228
   },
   {
    "id": "item-loto-sword-shield-35th",
@@ -11129,7 +11191,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 228
+   "order": 229
   },
   {
    "id": "item-loto-sword-shield-40th",
@@ -11170,7 +11232,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 229
+   "order": 230
   },
   {
    "id": "item-loto-armour-helm-40th",
@@ -11211,7 +11273,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Armour",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 230
+   "order": 231
   },
   {
    "id": "item-mcdonalds-dual-swords-2018",
@@ -11249,7 +11311,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Erdrick's equipment",
-   "order": 231
+   "order": 232
   },
   {
    "id": "item-zenithian-sword-shield",
@@ -11282,7 +11344,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 232
+   "order": 233
   },
   {
    "id": "item-zenithian-armour-helm",
@@ -11315,7 +11377,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 233
+   "order": 234
   },
   {
    "id": "item-zenithian-sword-shield-40th",
@@ -11348,7 +11410,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 234
+   "order": 235
   },
   {
    "id": "item-zenithian-armour-helm-40th",
@@ -11381,7 +11443,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Armour",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 235
+   "order": 236
   },
   {
    "id": "item-zenithian-sword-gold-mcdonalds-2019",
@@ -11418,7 +11480,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 236
+   "order": 237
   },
   {
    "id": "item-zenithian-sword-movie-2020",
@@ -11455,7 +11517,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Zenithian equipment",
-   "order": 237
+   "order": 238
   },
   {
    "id": "item-mini-loto-sword",
@@ -11503,7 +11565,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Sword",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 238
+   "order": 239
   },
   {
    "id": "item-mini-loto-shield",
@@ -11551,7 +11613,7 @@
    "wiki": "https://dragon-quest.org/wiki/Erdrick's_Shield",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 239
+   "order": 240
   },
   {
    "id": "item-mini-zenithian-sword",
@@ -11599,7 +11661,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Sword",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 240
+   "order": 241
   },
   {
    "id": "item-mini-zenithian-shield",
@@ -11647,7 +11709,7 @@
    "wiki": "https://dragon-quest.org/wiki/Zenithian_Shield",
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 241
+   "order": 242
   },
   {
    "id": "item-mini-liquid-metal-sword",
@@ -11690,7 +11752,7 @@
    ],
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 242
+   "order": 243
   },
   {
    "id": "item-mini-liquid-metal-shield",
@@ -11733,7 +11795,7 @@
    ],
    "section": "Items",
    "group": "Metallic Items Gallery Mini",
-   "order": 243
+   "order": 244
   }
  ]
 }
