@@ -1,12 +1,12 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-18",
  "base": "JPY",
  "source": "European Central Bank via frankfurter.dev",
  "rates": {
-  "USD": 0.0062034,
-  "EUR": 0.0057333,
-  "GBP": 0.0047876,
-  "KRW": 8.2226,
-  "CNY": 0.041442
+  "USD": 0.0061919,
+  "EUR": 0.0057847,
+  "GBP": 0.0048388,
+  "KRW": 8.3285,
+  "CNY": 0.041509
  }
 }
